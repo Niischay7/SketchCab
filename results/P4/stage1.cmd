@@ -1,0 +1,1 @@
+/Users/niischay/Desktop/BDA_Assignment_2/.venv/bin/python /Users/niischay/Desktop/BDA_Assignment_2/stage1_clean_bloom/stage1.py --set run_id=P4 --set partitions=4 --set consumers=6 --set key_mode=pickup_zone --set producer_rate=6000 --set num_events=300000 --set data_path=/Users/niischay/Downloads/yellow_tripdata_2026-01.parquet --set checkpoint_dir=checkpoints/P4

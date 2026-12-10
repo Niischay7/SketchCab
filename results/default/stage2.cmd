@@ -1,0 +1,1 @@
+/Users/niischay/Desktop/BDA_Assignment_2/.venv/bin/python /Users/niischay/Desktop/BDA_Assignment_2/stage2_stream_analytics/stage2.py --set run_id=default --set partitions=4 --set producer_rate=1000 --set data_path=/Users/niischay/Downloads/yellow_tripdata_2026-01.parquet --set checkpoint_dir=checkpoints/default

@@ -1,0 +1,12 @@
+loaded 30000 events (3724889 rows read, 3724888 clean); topic taxi.raw has 4 partitions; key=pickup_zone; rate=1000/s; duplicates 2%, delayed 2% (1-20s); run_id=demo-k100
+t=   5.0s  originals 5009/30000  sent=4963 (dup 39, delayed 7)  pending=136  delivered=4951  current=993/s
+t=  10.0s  originals 10004/30000  sent=9995 (dup 138, delayed 37)  pending=207  delivered=9982  current=1006/s
+t=  15.0s  originals 15012/30000  sent=15072 (dup 251, delayed 103)  pending=235  delivered=15049  current=1015/s
+t=  20.0s  originals 20013/30000  sent=20160 (dup 346, delayed 182)  pending=260  delivered=20147  current=1018/s
+t=  25.0s  originals 25012/30000  sent=25250 (dup 450, delayed 281)  pending=265  delivered=25238  current=1018/s
+t=  30.0s  originals 30000/30000  sent=30325 (dup 536, delayed 376)  pending=266  delivered=30322  current=1015/s
+t=  35.0s  originals 30000/30000  sent=30474 (dup 591, delayed 470)  pending=119  delivered=30474  current=30/s
+t=  40.0s  originals 30000/30000  sent=30538 (dup 593, delayed 532)  pending=56  delivered=30538  current=13/s
+t=  45.0s  originals 30000/30000  sent=30582 (dup 594, delayed 575)  pending=12  delivered=30582  current=9/s
+done: 30594 messages (594 duplicates, 587 delayed); main phase 30.01s = 1010.5 messages/s (requested 1000/s); drain 18.5s; skew 0.279; delivered 30594, failed 0
+wrote /Users/niischay/Desktop/BDA_Assignment_2/results/demo-k100/producer_stats.json and producer_truth.csv

@@ -1,0 +1,30 @@
+{
+  "run_id": "P4",
+  "requested_rate": 6000,
+  "actual_rate": 6087.9,
+  "total_sent": 306083,
+  "duplicates_sent": 6083,
+  "delayed_sent": 5841,
+  "messages_per_partition": {
+    "0": 66191,
+    "1": 83691,
+    "2": 86272,
+    "3": 69929
+  },
+  "skew": 0.2819,
+  "originals_sent": 300000,
+  "events_in_input": 300000,
+  "key_mode": "pickup_zone",
+  "partitions": 4,
+  "duplicate_rate": 0.02,
+  "delayed_event_rate": 0.02,
+  "max_delay_seconds": 20,
+  "main_phase_seconds": 50.007,
+  "main_phase_messages": 304439,
+  "drain_seconds": 21.691,
+  "delivered": 306083,
+  "failed": 0,
+  "interrupted": false,
+  "final": true,
+  "seed": 42
+}

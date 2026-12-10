@@ -1,0 +1,13 @@
+loaded 100000 events (3724889 rows read, 3724888 clean); topic taxi.raw has 4 partitions; key=pickup_zone; rate=3000/s; duplicates 2%, delayed 2% (1-20s); run_id=BLOOMFP
+t=   5.0s  originals 15015/100000  sent=14868 (dup 126, delayed 17)  pending=444  delivered=14828  current=2974/s
+t=  10.0s  originals 30030/100000  sent=30010 (dup 429, delayed 135)  pending=610  delivered=29958  current=3028/s
+t=  15.0s  originals 45009/100000  sent=45168 (dup 739, delayed 291)  pending=748  delivered=45126  current=3032/s
+t=  20.0s  originals 60028/100000  sent=60450 (dup 1038, delayed 554)  pending=746  delivered=60412  current=3056/s
+t=  25.0s  originals 75007/100000  sent=75683 (dup 1303, delayed 838)  pending=789  delivered=75647  current=3047/s
+t=  30.0s  originals 90001/100000  sent=90990 (dup 1603, delayed 1143)  pending=785  delivered=90950  current=3061/s
+t=  35.0s  originals 100000/100000  sent=101395 (dup 1903, delayed 1448)  pending=564  delivered=101391  current=2081/s
+t=  40.0s  originals 100000/100000  sent=101698 (dup 1961, delayed 1693)  pending=264  delivered=101698  current=61/s
+t=  45.0s  originals 100000/100000  sent=101867 (dup 1964, delayed 1859)  pending=97  delivered=101867  current=34/s
+t=  50.0s  originals 100000/100000  sent=101946 (dup 1964, delayed 1938)  pending=19  delivered=101946  current=16/s
+done: 101965 messages (1965 duplicates, 1956 delayed); main phase 33.34s = 3035.7 messages/s (requested 3000/s); drain 20.3s; skew 0.280; delivered 101965, failed 0
+wrote /Users/niischay/Desktop/BDA_Assignment_2/results/BLOOMFP/producer_stats.json and producer_truth.csv

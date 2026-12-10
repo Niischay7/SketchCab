@@ -1,0 +1,17 @@
+loaded 300000 events (3724889 rows read, 3724888 clean); topic taxi.raw has 4 partitions; key=pickup_zone; rate=6000/s; duplicates 2%, delayed 2% (1-20s); run_id=P2
+t=   5.0s  originals 30080/300000  sent=29796 (dup 271, delayed 43)  pending=860  delivered=29526  current=5959/s
+t=  10.0s  originals 60064/300000  sent=60023 (dup 868, delayed 247)  pending=1218  delivered=59947  current=6045/s
+t=  15.0s  originals 90060/300000  sent=90375 (dup 1451, delayed 582)  pending=1490  delivered=90289  current=6070/s
+t=  20.0s  originals 120017/300000  sent=120837 (dup 2045, delayed 1092)  pending=1564  delivered=120758  current=6092/s
+t=  25.0s  originals 150058/300000  sent=151481 (dup 2648, delayed 1692)  pending=1580  delivered=151402  current=6129/s
+t=  30.0s  originals 180074/300000  sent=182128 (dup 3307, delayed 2238)  pending=1598  delivered=182048  current=6129/s
+t=  35.0s  originals 210011/300000  sent=212655 (dup 3929, delayed 2811)  pending=1596  delivered=212577  current=6105/s
+t=  40.0s  originals 240009/300000  sent=243226 (dup 4509, delayed 3393)  pending=1599  delivered=243149  current=6114/s
+t=  45.0s  originals 270047/300000  sent=273871 (dup 5085, delayed 4017)  pending=1611  delivered=273793  current=6129/s
+t=  50.0s  originals 300000/300000  sent=304470 (dup 5708, delayed 4612)  pending=1575  delivered=304411  current=6120/s
+t=  55.0s  originals 300000/300000  sent=305347 (dup 6048, delayed 5149)  pending=708  delivered=305346  current=175/s
+t=  60.0s  originals 300000/300000  sent=305749 (dup 6063, delayed 5536)  pending=319  delivered=305746  current=80/s
+t=  65.0s  originals 300000/300000  sent=305990 (dup 6071, delayed 5769)  pending=82  delivered=305987  current=48/s
+t=  70.0s  originals 300000/300000  sent=306073 (dup 6073, delayed 5850)  pending=1  delivered=306073  current=17/s
+done: 306074 messages (6074 duplicates, 5850 delayed); main phase 50.01s = 6088.5 messages/s (requested 6000/s); drain 21.7s; skew 0.282; delivered 306074, failed 0
+wrote /Users/niischay/Desktop/BDA_Assignment_2/results/P2/producer_stats.json and producer_truth.csv

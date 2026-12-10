@@ -1,0 +1,21 @@
+{
+  "run_id": "P2",
+  "stage": "stage2",
+  "updated_ts_ms": 1792047660905,
+  "last_batch_id": 66,
+  "events_processed": 293981,
+  "late_dropped": 4467,
+  "bad_rows": 0,
+  "duplicates_marked": 8071,
+  "windows_closed": 63,
+  "open_windows": 7,
+  "periodic_reports": 15,
+  "watermark": "2026-01-03T14:05:24",
+  "eps": 3437.5,
+  "processed_offsets": {
+    "0": 81584,
+    "1": 97010,
+    "2": 67000,
+    "3": 52854
+  }
+}

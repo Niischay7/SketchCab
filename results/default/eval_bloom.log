@@ -1,0 +1,8 @@
+run default: read 99667 records from taxi.clean (4 partitions); evaluated 99667 (replayed copies ignored 0, not in truth 0, truth rows missing from clean 2329)
+Bloom: m=1917012 bits, k=7, inserted=97714 (sized for 200000 at p=0.01), theoretical FP rate at the end of the run 0.022%
+By arrival order at Stage 1:  TP=1953  FP=0  TN=97714  FN=0
+  FP rate = FP/(FP+TN) = 0/97714 = 0.000%   (expected over this run, as the filter filled: 0.003%)
+  FN rate = FN/(FN+TP) = 0/1953 = 0.000%
+By producer send order:       identical (no duplicate overtook its original)
+False positive examples: none
+wrote /Users/niischay/Desktop/BDA_Assignment_2/results/default/bloom_eval.json

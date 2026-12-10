@@ -1,0 +1,35 @@
+{
+  "run_id": "default",
+  "stage": "stage1",
+  "updated_ts_ms": 1792750444729,
+  "last_batch_id": 118,
+  "batches": 119,
+  "events_in": 101996,
+  "events_out": 99667,
+  "rejected": 2329,
+  "rejected_by_reason": {
+    "malformed_json": 0,
+    "missing_event_id": 0,
+    "missing_zone": 0,
+    "bad_timestamp": 0,
+    "missing_fare": 0,
+    "negative_fare": 1158,
+    "distance_out_of_range": 3,
+    "bad_duration": 1168
+  },
+  "bloom_seen_before": 1953,
+  "eps_overall": 822.4,
+  "eps_last_batch": 7.5,
+  "last_batch_events_in": 5,
+  "last_batch_seconds": 0.663,
+  "bloom": {
+    "n_inserted": 97714,
+    "m": 1917012,
+    "k": 7,
+    "memory_bytes": 239627,
+    "theoretical_fp_rate": 0.00021916222861231236,
+    "target_fp_rate": 0.01,
+    "n_expected": 200000,
+    "fill_ratio": 0.3001233169119442
+  }
+}

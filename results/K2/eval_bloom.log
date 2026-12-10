@@ -1,0 +1,18 @@
+run K2: read 298380 records from taxi.clean (4 partitions); evaluated 298380 (replayed copies ignored 0, not in truth 0, truth rows missing from clean 7647)
+Bloom: m=1917012 bits, k=7, inserted=289644 (sized for 200000 at p=0.01), theoretical FP rate at the end of the run 5.048%
+By arrival order at Stage 1:  TP=5873  FP=2863  TN=289644  FN=0
+  FP rate = FP/(FP+TN) = 2863/292507 = 0.979%   (expected over this run, as the filter filled: 0.967%)
+  FN rate = FN/(FN+TP) = 0/5873 = 0.000%
+By producer send order:       identical (no duplicate overtook its original)
+False positive examples (2863 total, first 10): new events that were flagged as seen before
+  2026-01-row-00058253  partition 3 offset 20157  stage1_ts_ms 1792065755100
+  2026-01-row-00061645  partition 2 offset 22874  stage1_ts_ms 1792065755141
+  2026-01-row-00064796  partition 0 offset 29278  stage1_ts_ms 1792065756043
+  2026-01-row-02684071  partition 2 offset 24176  stage1_ts_ms 1792065756046
+  2026-01-row-02685785  partition 2 offset 25302  stage1_ts_ms 1792065756934
+  2026-01-row-00068554  partition 1 offset 37341  stage1_ts_ms 1792065756935
+  2026-01-row-02687609  partition 2 offset 25968  stage1_ts_ms 1792065757766
+  2026-01-row-00070825  partition 1 offset 39068  stage1_ts_ms 1792065757795
+  2026-01-row-00072759  partition 1 offset 39512  stage1_ts_ms 1792065757812
+  2026-01-row-00072349  partition 0 offset 33135  stage1_ts_ms 1792065758649
+wrote /Users/niischay/Desktop/BDA_Assignment_2/results/K2/bloom_eval.json

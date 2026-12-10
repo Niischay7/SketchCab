@@ -1,0 +1,30 @@
+{
+  "run_id": "K1",
+  "requested_rate": 6000,
+  "actual_rate": 6088.8,
+  "total_sent": 306096,
+  "duplicates_sent": 6096,
+  "delayed_sent": 5828,
+  "messages_per_partition": {
+    "0": 66212,
+    "1": 83703,
+    "2": 86272,
+    "3": 69909
+  },
+  "skew": 0.2818,
+  "originals_sent": 300000,
+  "events_in_input": 300000,
+  "key_mode": "pickup_zone",
+  "partitions": 4,
+  "duplicate_rate": 0.02,
+  "delayed_event_rate": 0.02,
+  "max_delay_seconds": 20,
+  "main_phase_seconds": 50.006,
+  "main_phase_messages": 304476,
+  "drain_seconds": 21.918,
+  "delivered": 306096,
+  "failed": 0,
+  "interrupted": false,
+  "final": true,
+  "seed": 42
+}

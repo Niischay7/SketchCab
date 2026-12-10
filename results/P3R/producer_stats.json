@@ -1,0 +1,30 @@
+{
+  "run_id": "P3R",
+  "requested_rate": 6000,
+  "actual_rate": 6087.3,
+  "total_sent": 306014,
+  "duplicates_sent": 6014,
+  "delayed_sent": 5910,
+  "messages_per_partition": {
+    "0": 66251,
+    "1": 83662,
+    "2": 86227,
+    "3": 69874
+  },
+  "skew": 0.2818,
+  "originals_sent": 300000,
+  "events_in_input": 300000,
+  "key_mode": "pickup_zone",
+  "partitions": 4,
+  "duplicate_rate": 0.02,
+  "delayed_event_rate": 0.02,
+  "max_delay_seconds": 20,
+  "main_phase_seconds": 50.002,
+  "main_phase_messages": 304374,
+  "drain_seconds": 21.434,
+  "delivered": 306014,
+  "failed": 0,
+  "interrupted": false,
+  "final": true,
+  "seed": 42
+}

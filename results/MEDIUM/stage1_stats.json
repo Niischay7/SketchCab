@@ -1,0 +1,35 @@
+{
+  "run_id": "MEDIUM",
+  "stage": "stage1",
+  "updated_ts_ms": 1792066216719,
+  "last_batch_id": 62,
+  "batches": 63,
+  "events_in": 306048,
+  "events_out": 298413,
+  "rejected": 7635,
+  "rejected_by_reason": {
+    "malformed_json": 0,
+    "missing_event_id": 0,
+    "missing_zone": 0,
+    "bad_timestamp": 0,
+    "missing_fare": 0,
+    "negative_fare": 4087,
+    "distance_out_of_range": 11,
+    "bad_duration": 3537
+  },
+  "bloom_seen_before": 8789,
+  "eps_overall": 3796.0,
+  "eps_last_batch": 1.5,
+  "last_batch_events_in": 1,
+  "last_batch_seconds": 0.664,
+  "bloom": {
+    "n_inserted": 289624,
+    "m": 1917012,
+    "k": 7,
+    "memory_bytes": 239627,
+    "theoretical_fp_rate": 0.0504656485229548,
+    "target_fp_rate": 0.01,
+    "n_expected": 200000,
+    "fill_ratio": 0.6563094023407261
+  }
+}

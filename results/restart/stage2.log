@@ -1,0 +1,220 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/10/15 18:15:50 WARN Utils: Your hostname, Niischays-MacBook-Air.local, resolves to a loopback address: 127.0.0.1; using 192.168.44.134 instead (on interface en0)
+26/10/15 18:15:50 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+:: loading settings :: url = jar:file:/Users/niischay/Desktop/BDA_Assignment_2/.venv/lib/python3.14/site-packages/pyspark/jars/ivy-2.5.3.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /Users/niischay/.ivy2.5.2/cache
+The jars for the packages stored in: /Users/niischay/.ivy2.5.2/jars
+org.apache.spark#spark-sql-kafka-0-10_2.13 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-6a5036a9-f0c5-496c-b6e1-2b765f6220ac;1.0
+	confs: [default]
+	found org.apache.spark#spark-sql-kafka-0-10_2.13;4.2.0 in spark-list
+	found org.apache.spark#spark-token-provider-kafka-0-10_2.13;4.2.0 in spark-list
+	found org.apache.kafka#kafka-clients;3.9.2 in central
+	found at.yawk.lz4#lz4-java;1.11.0 in spark-list
+	found org.xerial.snappy#snappy-java;1.1.10.8 in spark-list
+	found org.slf4j#slf4j-api;2.0.17 in central
+	found org.apache.hadoop#hadoop-client-runtime;3.5.0 in central
+	found org.apache.hadoop#hadoop-client-api;3.5.0 in spark-list
+	found com.google.code.findbugs#jsr305;3.0.0 in spark-list
+	found org.scala-lang.modules#scala-parallel-collections_2.13;1.2.0 in central
+	found org.apache.commons#commons-pool2;2.13.1 in spark-list
+:: resolution report :: resolve 421ms :: artifacts dl 11ms
+	:: modules in use:
+	at.yawk.lz4#lz4-java;1.11.0 from spark-list in [default]
+	com.google.code.findbugs#jsr305;3.0.0 from spark-list in [default]
+	org.apache.commons#commons-pool2;2.13.1 from spark-list in [default]
+	org.apache.hadoop#hadoop-client-api;3.5.0 from spark-list in [default]
+	org.apache.hadoop#hadoop-client-runtime;3.5.0 from central in [default]
+	org.apache.kafka#kafka-clients;3.9.2 from central in [default]
+	org.apache.spark#spark-sql-kafka-0-10_2.13;4.2.0 from spark-list in [default]
+	org.apache.spark#spark-token-provider-kafka-0-10_2.13;4.2.0 from spark-list in [default]
+	org.scala-lang.modules#scala-parallel-collections_2.13;1.2.0 from central in [default]
+	org.slf4j#slf4j-api;2.0.17 from central in [default]
+	org.xerial.snappy#snappy-java;1.1.10.8 from spark-list in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   11  |   0   |   0   |   0   ||   11  |   0   |
+	---------------------------------------------------------------------
+
+:: problems summary ::
+:::: ERRORS
+	unknown resolver null
+
+	unknown resolver null
+
+	unknown resolver null
+
+	unknown resolver null
+
+
+:: USE VERBOSE OR DEBUG MESSAGE LEVEL FOR MORE DETAILS
+:: retrieving :: org.apache.spark#spark-submit-parent-6a5036a9-f0c5-496c-b6e1-2b765f6220ac
+	confs: [default]
+	0 artifacts copied, 11 already retrieved (0kB/7ms)
+26/10/15 18:15:51 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+/Users/niischay/Desktop/BDA_Assignment_2/.venv/lib/python3.14/site-packages/pyspark/testing/utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+26/10/15 18:15:56 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+stage2 running: taxi.clean -> taxi.metrics, local[4], lateness 21600s, window 60 min, report every 5s, state /Users/niischay/Desktop/BDA_Assignment_2/checkpoints/restart/stage2_state.pkl
+batch 0: 0 rows, accepted 0, late 0, windows closed 0, reports 0, open windows 0, 0.74s @1792068359215
+26/10/15 18:15:59 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 2078 milliseconds
+[Stage 0:>                                                          (0 + 1) / 1]                                                                                idle periodic report restart-periodic-000001
+batch 1: 1084 rows, accepted 1084, late 0, windows closed 0, reports 1, open windows 2, 1.61s @1792068368781
+26/10/15 18:16:08 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1915 milliseconds
+batch 2: 5259 rows, accepted 5259, late 0, windows closed 0, reports 0, open windows 2, 1.15s @1792068370173
+26/10/15 18:16:10 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1395 milliseconds
+[Stage 10:===========================================>              (3 + 1) / 4]                                                                                batch 3: 1691 rows, accepted 1691, late 0, windows closed 0, reports 0, open windows 2, 0.87s @1792068371289
+26/10/15 18:16:11 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1044 milliseconds
+[Stage 15:===========================================>              (3 + 1) / 4]                                                                                batch 4: 2815 rows, accepted 2815, late 0, windows closed 0, reports 0, open windows 3, 1.20s @1792068372649
+26/10/15 18:16:12 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1420 milliseconds
+[Stage 18:>                                                         (0 + 4) / 4]                                                                                batch 5: 2106 rows, accepted 2106, late 0, windows closed 0, reports 1, open windows 3, 0.95s @1792068373815
+26/10/15 18:16:13 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1128 milliseconds
+batch 6: 1371 rows, accepted 1371, late 0, windows closed 0, reports 0, open windows 3, 0.67s @1792068374722
+batch 7: 1533 rows, accepted 1533, late 0, windows closed 0, reports 0, open windows 3, 0.63s @1792068375516
+batch 8: 1478 rows, accepted 1478, late 0, windows closed 0, reports 0, open windows 3, 0.77s @1792068376434
+batch 9: 1473 rows, accepted 1473, late 0, windows closed 0, reports 0, open windows 3, 0.88s @1792068377446
+26/10/15 18:16:17 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1035 milliseconds
+batch 10: 1487 rows, accepted 1487, late 0, windows closed 0, reports 0, open windows 4, 0.83s @1792068378442
+batch 11: 1468 rows, accepted 1468, late 0, windows closed 0, reports 1, open windows 4, 0.91s @1792068379481
+26/10/15 18:16:19 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1037 milliseconds
+batch 12: 1490 rows, accepted 1490, late 0, windows closed 0, reports 0, open windows 4, 0.74s @1792068380364
+batch 13: 1489 rows, accepted 1489, late 0, windows closed 0, reports 0, open windows 4, 0.89s @1792068381354
+batch 14: 1494 rows, accepted 1494, late 0, windows closed 0, reports 0, open windows 4, 0.92s @1792068382382
+26/10/15 18:16:22 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1028 milliseconds
+batch 15: 1486 rows, accepted 1486, late 0, windows closed 0, reports 0, open windows 5, 0.86s @1792068383343
+batch 16: 1489 rows, accepted 1489, late 0, windows closed 0, reports 0, open windows 5, 0.90s @1792068384354
+26/10/15 18:16:24 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1002 milliseconds
+batch 17: 1489 rows, accepted 1489, late 0, windows closed 0, reports 1, open windows 5, 0.94s @1792068385399
+26/10/15 18:16:25 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1047 milliseconds
+batch 18: 1508 rows, accepted 1508, late 0, windows closed 0, reports 0, open windows 5, 0.85s @1792068386356
+batch 19: 1512 rows, accepted 1512, late 0, windows closed 0, reports 0, open windows 6, 0.89s @1792068387353
+26/10/15 18:16:27 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1005 milliseconds
+batch 20: 1494 rows, accepted 1494, late 0, windows closed 0, reports 0, open windows 6, 0.89s @1792068388355
+batch 21: 1501 rows, accepted 1501, late 0, windows closed 0, reports 0, open windows 6, 0.89s @1792068389345
+batch 22: 1501 rows, accepted 1501, late 0, windows closed 0, reports 1, open windows 7, 1.04s @1792068390480
+26/10/15 18:16:30 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1150 milliseconds
+batch 23: 1489 rows, accepted 1489, late 0, windows closed 0, reports 0, open windows 7, 0.72s @1792068391327
+batch 24: 1515 rows, accepted 1515, late 0, windows closed 1, reports 1, open windows 7, 0.96s @1792068392383
+26/10/15 18:16:32 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1057 milliseconds
+batch 25: 1489 rows, accepted 1489, late 0, windows closed 1, reports 1, open windows 7, 0.90s @1792068393388
+batch 26: 1512 rows, accepted 1512, late 0, windows closed 1, reports 1, open windows 7, 0.89s @1792068394381
+  late_dropped 2 events in batch 27, e.g. {'event_id': '2026-01-row-00008183', 'event_time': '2026-01-01T01:39:53', 'window_start': '2026-01-01T01:00:00', 'watermark': '2026-01-01T02:11:28', 'batch_id': 27}
+batch 27: 1496 rows, accepted 1494, late 2, windows closed 1, reports 1, open windows 7, 0.90s @1792068395379
+  late_dropped 10 events in batch 28, e.g. {'event_id': '2026-01-row-00008389', 'event_time': '2026-01-01T01:49:09', 'window_start': '2026-01-01T01:00:00', 'watermark': '2026-01-01T03:02:48', 'batch_id': 28}
+batch 28: 1495 rows, accepted 1485, late 10, windows closed 0, reports 1, open windows 7, 0.90s @1792068396379
+  late_dropped 10 events in batch 29, e.g. {'event_id': '2026-01-row-02649530', 'event_time': '2026-01-01T02:40:19', 'window_start': '2026-01-01T02:00:00', 'watermark': '2026-01-01T03:44:46', 'batch_id': 29}
+batch 29: 1506 rows, accepted 1496, late 10, windows closed 1, reports 1, open windows 7, 0.99s @1792068397468
+26/10/15 18:16:37 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1111 milliseconds
+  late_dropped 14 events in batch 30, e.g. {'event_id': '2026-01-row-02652832', 'event_time': '2026-01-01T03:16:11', 'window_start': '2026-01-01T03:00:00', 'watermark': '2026-01-01T04:18:12', 'batch_id': 30}
+batch 30: 1488 rows, accepted 1474, late 14, windows closed 0, reports 0, open windows 7, 0.75s @1792068398346
+  late_dropped 19 events in batch 31, e.g. {'event_id': '2026-01-row-02652751', 'event_time': '2026-01-01T03:42:06', 'window_start': '2026-01-01T03:00:00', 'watermark': '2026-01-01T04:46:42', 'batch_id': 31}
+batch 31: 1498 rows, accepted 1479, late 19, windows closed 1, reports 1, open windows 7, 0.91s @1792068399366
+26/10/15 18:16:39 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1017 milliseconds
+  late_dropped 17 events in batch 32, e.g. {'event_id': '2026-01-row-00010940', 'event_time': '2026-01-01T02:42:42', 'window_start': '2026-01-01T02:00:00', 'watermark': '2026-01-01T05:10:57', 'batch_id': 32}
+batch 32: 1496 rows, accepted 1479, late 17, windows closed 0, reports 0, open windows 7, 0.89s @1792068400352
+---- Stage 2 restarted by restart_test.sh at 18:16:52 with the same command line ----
+restored state from stage2_state.pkl (batch 32, 53130 events)
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/10/15 18:16:53 WARN Utils: Your hostname, Niischays-MacBook-Air.local, resolves to a loopback address: 127.0.0.1; using 192.168.44.134 instead (on interface en0)
+26/10/15 18:16:53 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+:: loading settings :: url = jar:file:/Users/niischay/Desktop/BDA_Assignment_2/.venv/lib/python3.14/site-packages/pyspark/jars/ivy-2.5.3.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /Users/niischay/.ivy2.5.2/cache
+The jars for the packages stored in: /Users/niischay/.ivy2.5.2/jars
+org.apache.spark#spark-sql-kafka-0-10_2.13 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-70b0dcc7-139d-4c5a-8d6f-552bcb210786;1.0
+	confs: [default]
+	found org.apache.spark#spark-sql-kafka-0-10_2.13;4.2.0 in spark-list
+	found org.apache.spark#spark-token-provider-kafka-0-10_2.13;4.2.0 in spark-list
+	found org.apache.kafka#kafka-clients;3.9.2 in central
+	found at.yawk.lz4#lz4-java;1.11.0 in spark-list
+	found org.xerial.snappy#snappy-java;1.1.10.8 in spark-list
+	found org.slf4j#slf4j-api;2.0.17 in central
+	found org.apache.hadoop#hadoop-client-runtime;3.5.0 in central
+	found org.apache.hadoop#hadoop-client-api;3.5.0 in spark-list
+	found com.google.code.findbugs#jsr305;3.0.0 in spark-list
+	found org.scala-lang.modules#scala-parallel-collections_2.13;1.2.0 in central
+	found org.apache.commons#commons-pool2;2.13.1 in spark-list
+:: resolution report :: resolve 310ms :: artifacts dl 9ms
+	:: modules in use:
+	at.yawk.lz4#lz4-java;1.11.0 from spark-list in [default]
+	com.google.code.findbugs#jsr305;3.0.0 from spark-list in [default]
+	org.apache.commons#commons-pool2;2.13.1 from spark-list in [default]
+	org.apache.hadoop#hadoop-client-api;3.5.0 from spark-list in [default]
+	org.apache.hadoop#hadoop-client-runtime;3.5.0 from central in [default]
+	org.apache.kafka#kafka-clients;3.9.2 from central in [default]
+	org.apache.spark#spark-sql-kafka-0-10_2.13;4.2.0 from spark-list in [default]
+	org.apache.spark#spark-token-provider-kafka-0-10_2.13;4.2.0 from spark-list in [default]
+	org.scala-lang.modules#scala-parallel-collections_2.13;1.2.0 from central in [default]
+	org.slf4j#slf4j-api;2.0.17 from central in [default]
+	org.xerial.snappy#snappy-java;1.1.10.8 from spark-list in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   11  |   0   |   0   |   0   ||   11  |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-70b0dcc7-139d-4c5a-8d6f-552bcb210786
+	confs: [default]
+	0 artifacts copied, 11 already retrieved (0kB/6ms)
+26/10/15 18:16:54 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+/Users/niischay/Desktop/BDA_Assignment_2/.venv/lib/python3.14/site-packages/pyspark/testing/utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+26/10/15 18:16:58 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+stage2 running: taxi.clean -> taxi.metrics, local[4], lateness 21600s, window 60 min, report every 5s, state /Users/niischay/Desktop/BDA_Assignment_2/checkpoints/restart/stage2_state.pkl
+[Stage 0:>                                                          (0 + 4) / 4]                                                                                  late_dropped 17 events in batch 33, e.g. {'event_id': '2026-01-row-02656175', 'event_time': '2026-01-01T04:59:46', 'window_start': '2026-01-01T04:00:00', 'watermark': '2026-01-01T05:33:48', 'batch_id': 33}
+batch 33: 1510 rows, accepted 1493, late 17, windows closed 0, reports 0, open windows 7, 2.25s @1792068421337
+26/10/15 18:17:01 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 2774 milliseconds
+[Stage 4:>                                                          (0 + 4) / 4]                                                                                [Stage 5:============================================>              (3 + 1) / 4]                                                                                [Stage 8:>                                                          (0 + 1) / 1]                                                                                  late_dropped 59 events in batch 34, e.g. {'event_id': '2026-01-row-02654785', 'event_time': '2026-01-01T04:02:22', 'window_start': '2026-01-01T04:00:00', 'watermark': '2026-01-01T05:52:55', 'batch_id': 34}
+batch 34: 31281 rows, accepted 31222, late 59, windows closed 6, reports 7, open windows 7, 3.68s @1792068425239
+26/10/15 18:17:05 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 3865 milliseconds
+[Stage 9:>                                                          (0 + 4) / 4]                                                                                batch 35: 5934 rows, accepted 5934, late 0, windows closed 1, reports 1, open windows 7, 1.07s @1792068426454
+26/10/15 18:17:06 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1208 milliseconds
+batch 36: 1491 rows, accepted 1491, late 0, windows closed 0, reports 0, open windows 7, 0.82s @1792068427391
+batch 37: 1481 rows, accepted 1481, late 0, windows closed 1, reports 1, open windows 7, 0.87s @1792068428404
+26/10/15 18:17:08 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1005 milliseconds
+batch 38: 1500 rows, accepted 1500, late 0, windows closed 0, reports 1, open windows 7, 0.88s @1792068429386
+batch 39: 1488 rows, accepted 1488, late 0, windows closed 0, reports 0, open windows 7, 0.96s @1792068430453
+26/10/15 18:17:10 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1068 milliseconds
+batch 40: 1390 rows, accepted 1390, late 0, windows closed 0, reports 0, open windows 7, 0.97s @1792068431527
+26/10/15 18:17:11 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1095 milliseconds
+batch 41: 55 rows, accepted 55, late 0, windows closed 0, reports 0, open windows 7, 0.85s @1792068432505
+[Stage 40:==============>                                           (1 + 3) / 4]                                                                                batch 42: 49 rows, accepted 49, late 0, windows closed 0, reports 0, open windows 7, 0.77s @1792068433371
+batch 43: 33 rows, accepted 33, late 0, windows closed 0, reports 1, open windows 7, 1.22s @1792068434695
+26/10/15 18:17:14 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1332 milliseconds
+batch 44: 43 rows, accepted 43, late 0, windows closed 0, reports 0, open windows 7, 0.95s @1792068435750
+26/10/15 18:17:15 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1049 milliseconds
+batch 45: 27 rows, accepted 27, late 0, windows closed 0, reports 0, open windows 7, 1.09s @1792068436944
+26/10/15 18:17:16 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1189 milliseconds
+batch 46: 31 rows, accepted 31, late 0, windows closed 0, reports 0, open windows 7, 0.61s @1792068437650
+batch 47: 21 rows, accepted 21, late 0, windows closed 0, reports 0, open windows 7, 1.05s @1792068439110
+26/10/15 18:17:19 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1153 milliseconds
+batch 48: 10 rows, accepted 10, late 0, windows closed 0, reports 1, open windows 7, 0.64s @1792068439848
+batch 49: 19 rows, accepted 19, late 0, windows closed 0, reports 0, open windows 7, 0.70s @1792068440764
+batch 50: 10 rows, accepted 10, late 0, windows closed 0, reports 0, open windows 7, 0.88s @1792068441943
+batch 51: 14 rows, accepted 14, late 0, windows closed 0, reports 0, open windows 7, 0.60s @1792068442659
+batch 52: 14 rows, accepted 14, late 0, windows closed 0, reports 0, open windows 7, 1.10s @1792068444157
+26/10/15 18:17:24 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1207 milliseconds
+batch 53: 10 rows, accepted 10, late 0, windows closed 0, reports 0, open windows 7, 0.49s @1792068444779
+batch 54: 7 rows, accepted 7, late 0, windows closed 0, reports 1, open windows 7, 0.75s @1792068445804
+batch 55: 10 rows, accepted 10, late 0, windows closed 0, reports 0, open windows 7, 1.10s @1792068447153
+26/10/15 18:17:27 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1197 milliseconds
+batch 56: 7 rows, accepted 7, late 0, windows closed 0, reports 0, open windows 7, 1.09s @1792068448340
+26/10/15 18:17:28 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1185 milliseconds
+batch 57: 4 rows, accepted 4, late 0, windows closed 0, reports 0, open windows 7, 0.34s @1792068448769
+batch 58: 7 rows, accepted 7, late 0, windows closed 0, reports 0, open windows 7, 1.11s @1792068450173
+26/10/15 18:17:30 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1212 milliseconds
+batch 59: 3 rows, accepted 3, late 0, windows closed 0, reports 1, open windows 7, 1.14s @1792068451403
+26/10/15 18:17:31 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1233 milliseconds
+stopping ...
+26/10/15 18:17:57 WARN DAGScheduler: Failed to cancel job group 190ed923-ef53-468f-b16f-4459f9cb26da. Cannot find active jobs for it.
+26/10/15 18:17:57 WARN DAGScheduler: Failed to cancel job group 190ed923-ef53-468f-b16f-4459f9cb26da. Cannot find active jobs for it.

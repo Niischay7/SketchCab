@@ -1,0 +1,13 @@
+loaded 300000 events (3724889 rows read, 3724888 clean); topic taxi.raw has 4 partitions; key=pickup_zone; rate=10000/s; duplicates 2%, delayed 2% (1-20s); run_id=HIGH
+t=   5.0s  originals 50195/300000  sent=49760 (dup 445, delayed 81)  pending=1444  delivered=48947  current=9952/s
+t=  10.1s  originals 100529/300000  sent=100448 (dup 1447, delayed 410)  pending=2059  delivered=100058  current=10138/s
+t=  15.0s  originals 150098/300000  sent=150563 (dup 2407, delayed 984)  pending=2512  delivered=150428  current=10023/s
+t=  20.0s  originals 200297/300000  sent=201686 (dup 3457, delayed 1843)  pending=2644  delivered=201625  current=10225/s
+t=  25.0s  originals 250114/300000  sent=252460 (dup 4459, delayed 2782)  pending=2653  delivered=252303  current=10155/s
+t=  30.0s  originals 300000/300000  sent=303425 (dup 5474, delayed 3818)  pending=2583  delivered=303293  current=10193/s
+t=  35.0s  originals 300000/300000  sent=304876 (dup 6023, delayed 4720)  pending=1152  delivered=304874  current=290/s
+t=  40.0s  originals 300000/300000  sent=305518 (dup 6036, delayed 5349)  pending=530  delivered=305517  current=128/s
+t=  45.0s  originals 300000/300000  sent=305919 (dup 6052, delayed 5734)  pending=136  delivered=305919  current=80/s
+t=  50.0s  originals 300000/300000  sent=306056 (dup 6056, delayed 5867)  pending=1  delivered=306056  current=27/s
+done: 306057 messages (6057 duplicates, 5867 delayed); main phase 30.01s = 10111.1 messages/s (requested 10000/s); drain 22.5s; skew 0.282; delivered 306057, failed 0
+wrote /Users/niischay/Desktop/BDA_Assignment_2/results/HIGH/producer_stats.json and producer_truth.csv

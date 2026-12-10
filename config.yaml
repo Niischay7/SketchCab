@@ -1,0 +1,53 @@
+# Single configuration file for the whole pipeline.
+# Override any value from the command line with: --set key=value
+# (nested keys use dots, e.g. --set topics.raw=taxi.raw.test)
+
+# ---- Values fixed by the assignment (Section 3) ----
+partitions: 4                    # partitions for taxi.raw and taxi.clean
+producer_rate: 1000              # events/second
+duplicate_rate: 0.02             # 2% deliberate duplicate sends
+delayed_event_rate: 0.02         # 2% emitted late
+max_delay_seconds: 20
+window_minutes: 60
+hll_precision: 12
+dgim_max_window: 10000
+bloom_expected_items: 200000
+bloom_false_positive_target: 0.01
+lsh_num_hashes: 100
+lsh_bands: 20
+lsh_rows_per_band: 5
+jaccard_threshold: 0.50
+
+# ---- Our own keys ----
+bootstrap_servers: localhost:9092
+
+topics:                          # names are fixed by the assignment
+  raw: taxi.raw
+  clean: taxi.clean
+  metrics: taxi.metrics
+  lsh: taxi.lsh
+
+data_path: data/taxi.parquet     # placeholder: set to the real taxi file
+run_id: default-run              # goes into every results.jsonl line, e.g. P3-medium
+key_mode: pickup_zone            # pickup_zone | none (none = round-robin)
+num_events: 100000               # events to replay; 0 = the whole file
+consumers: 4                     # parallel consumers / processing slots
+checkpoint_dir: checkpoints
+results_dir: results
+
+reservoir_sizes: [100, 1000, 10000]
+dgim_query_ks: [1000, 5000, 10000]
+
+lsh_alt_bands: 25                # second LSH setting; bands * rows must equal lsh_num_hashes
+lsh_alt_rows: 4
+diverse_min_dropoffs: 10         # "diverse" pickup zone: at least this many distinct drop-offs
+lsh_min_trips: 20                # a zone needs at least this many trips in a window
+slow_trip_minutes: 30            # slow trip = more than this many minutes
+
+# ---- Stage 2 ----
+allowed_lateness_seconds: 21600  # watermark = max event_time seen - this, in EVENT-time seconds. A copy can arrive up to
+                                 # 20 s (max delay) + 5 s (duplicate gap) + 2 s (two 1 s batches) = 27 real seconds late;
+                                 # the replay runs about 720 event-seconds per real second (January data, 1000 events/s),
+                                 # so 27 x 720 = about 19,500; rounded up to 6 h
+report_interval_seconds: 5       # a "periodic" report to taxi.metrics every N seconds
+sampling_budget_fraction: 0.10   # 5.3: stored events per window as a share of the previous window's events

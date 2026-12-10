@@ -1,0 +1,17 @@
+
+# added for GitHub upload
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.claude/
+*.zip
+*.npy
+*.npz
+*.parquet
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+CITI Program*

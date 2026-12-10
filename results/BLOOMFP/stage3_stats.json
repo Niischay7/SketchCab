@@ -1,0 +1,14 @@
+{
+  "run_id": "BLOOMFP",
+  "stage": "stage3",
+  "updated_ts_ms": 1792068565158,
+  "last_batch_id": 51,
+  "events_processed": 99005,
+  "late_dropped": 624,
+  "bad_rows": 0,
+  "duplicates_marked": 33469,
+  "windows_closed": 14,
+  "open_windows": 7,
+  "watermark": "2026-01-01T13:58:56",
+  "eps": 1612.1
+}

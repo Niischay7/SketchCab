@@ -1,0 +1,35 @@
+{
+  "run_id": "restart",
+  "stage": "stage1",
+  "updated_ts_ms": 1792068449731,
+  "last_batch_id": 85,
+  "batches": 86,
+  "events_in": 101982,
+  "events_out": 99651,
+  "rejected": 2331,
+  "rejected_by_reason": {
+    "malformed_json": 0,
+    "missing_event_id": 0,
+    "missing_zone": 0,
+    "bad_timestamp": 0,
+    "missing_fare": 0,
+    "negative_fare": 1159,
+    "distance_out_of_range": 2,
+    "bad_duration": 1170
+  },
+  "bloom_seen_before": 1937,
+  "eps_overall": 1115.1,
+  "eps_last_batch": 4.5,
+  "last_batch_events_in": 3,
+  "last_batch_seconds": 0.672,
+  "bloom": {
+    "n_inserted": 97714,
+    "m": 1917012,
+    "k": 7,
+    "memory_bytes": 239627,
+    "theoretical_fp_rate": 0.00021916222861231236,
+    "target_fp_rate": 0.01,
+    "n_expected": 200000,
+    "fill_ratio": 0.3001233169119442
+  }
+}

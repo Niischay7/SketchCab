@@ -1,0 +1,21 @@
+{
+  "run_id": "restart",
+  "stage": "stage2",
+  "updated_ts_ms": 1792068400351,
+  "last_batch_id": 32,
+  "events_processed": 53130,
+  "late_dropped": 72,
+  "bad_rows": 0,
+  "duplicates_marked": 974,
+  "windows_closed": 6,
+  "open_windows": 7,
+  "periodic_reports": 7,
+  "watermark": "2026-01-01T05:33:48",
+  "eps": 1270.4,
+  "processed_offsets": {
+    "0": 13590,
+    "1": 16516,
+    "2": 11586,
+    "3": 11510
+  }
+}

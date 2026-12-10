@@ -1,0 +1,26 @@
+loaded 100000 events (3724889 rows read, 3724888 clean); topic taxi.raw has 4 partitions; key=pickup_zone; rate=1000/s; duplicates 2%, delayed 2% (1-20s); run_id=default
+t=   5.0s  originals 5005/100000  sent=4959 (dup 39, delayed 7)  pending=136  delivered=4935  current=992/s
+t=  10.0s  originals 10010/100000  sent=10008 (dup 139, delayed 37)  pending=206  delivered=9987  current=1010/s
+t=  15.0s  originals 15008/100000  sent=15081 (dup 260, delayed 99)  pending=230  delivered=15068  current=1015/s
+t=  20.0s  originals 20001/100000  sent=20158 (dup 356, delayed 179)  pending=253  delivered=20146  current=1015/s
+t=  25.0s  originals 25003/100000  sent=25239 (dup 454, delayed 271)  pending=270  delivered=25227  current=1016/s
+t=  30.0s  originals 30010/100000  sent=30339 (dup 546, delayed 365)  pending=267  delivered=30325  current=1020/s
+t=  35.0s  originals 35006/100000  sent=35441 (dup 645, delayed 471)  pending=265  delivered=35427  current=1020/s
+t=  40.0s  originals 40009/100000  sent=40544 (dup 750, delayed 567)  pending=266  delivered=40532  current=1021/s
+t=  45.0s  originals 45007/100000  sent=45641 (dup 847, delayed 666)  pending=273  delivered=45629  current=1019/s
+t=  50.0s  originals 50002/100000  sent=50756 (dup 953, delayed 759)  pending=259  delivered=50743  current=1023/s
+t=  55.0s  originals 55003/100000  sent=55883 (dup 1058, delayed 862)  pending=235  delivered=55869  current=1025/s
+t=  60.0s  originals 60007/100000  sent=60977 (dup 1157, delayed 956)  pending=233  delivered=60965  current=1019/s
+t=  65.0s  originals 65009/100000  sent=66069 (dup 1253, delayed 1043)  pending=245  delivered=66057  current=1018/s
+t=  70.0s  originals 70011/100000  sent=71158 (dup 1347, delayed 1132)  pending=261  delivered=71145  current=1018/s
+t=  75.0s  originals 75002/100000  sent=76238 (dup 1452, delayed 1220)  pending=268  delivered=76225  current=1016/s
+t=  80.0s  originals 80011/100000  sent=81349 (dup 1547, delayed 1334)  pending=260  delivered=81336  current=1022/s
+t=  85.0s  originals 85005/100000  sent=86464 (dup 1657, delayed 1428)  pending=256  delivered=86450  current=1023/s
+t=  90.0s  originals 90001/100000  sent=91570 (dup 1773, delayed 1512)  pending=253  delivered=91558  current=1021/s
+t=  95.0s  originals 95013/100000  sent=96663 (dup 1866, delayed 1613)  pending=260  delivered=96651  current=1019/s
+t= 100.0s  originals 100000/100000  sent=101745 (dup 1947, delayed 1723)  pending=249  delivered=101742  current=1016/s
+t= 105.0s  originals 100000/100000  sent=101882 (dup 1995, delayed 1812)  pending=113  delivered=101882  current=27/s
+t= 110.0s  originals 100000/100000  sent=101947 (dup 1995, delayed 1877)  pending=48  delivered=101947  current=13/s
+t= 115.0s  originals 100000/100000  sent=101980 (dup 1995, delayed 1910)  pending=16  delivered=101980  current=7/s
+done: 101996 messages (1996 duplicates, 1925 delayed); main phase 100.01s = 1017.4 messages/s (requested 1000/s); drain 18.3s; skew 0.280; delivered 101996, failed 0
+wrote /Users/niischay/Desktop/BDA_Assignment_2/results/default/producer_stats.json and producer_truth.csv

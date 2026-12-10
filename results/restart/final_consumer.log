@@ -1,0 +1,16 @@
+final consumer: taxi.metrics + taxi.lsh -> /Users/niischay/Desktop/BDA_Assignment_2/results/results.jsonl (run_id restart); 630 windows already in the file will be skipped
+restart 2025-12-31T23:00 | events 41,222 | hll 5/5 (0.1%) | dgim k=5000 387.0/362 | fare err 1.11% | lsh 0 cand, 0 true, recall n/a | p95 3898 ms | lag 1489 | prod 1517/s
+restart 2026-01-01T00:00 | events 42,711 | hll 3694/3696 (0.0%) | dgim k=5000 534.0/437 | fare err 0.87% | lsh 339 cand, 374 true, recall 0.57 | p95 4687 ms | lag 1512 | prod 1517/s
+restart 2026-01-01T01:00 | events 44,223 | hll 4339/4332 (0.2%) | dgim k=5000 406.0/459 | fare err 1.06% | lsh 354 cand, 390 true, recall 0.62 | p95 1943 ms | lag 1496 | prod 1517/s
+restart 2026-01-01T02:00 | events 45,717 | hll 3835/3758 (2.0%) | dgim k=5000 496.0/420 | fare err 1.47% | lsh 231 cand, 182 true, recall 0.62 | p95 1473 ms | lag 1495 | prod 1517/s
+restart 2026-01-01T03:00 | events 48,698 | hll 3455/3422 (1.0%) | dgim k=5000 415.0/317 | fare err 1.37% | lsh 177 cand, 92 true, recall 0.70 | p95 1416 ms | lag 1488 | prod 1517/s
+restart 2026-01-01T04:00 | events 51,651 | hll 2436/2480 (1.8%) | dgim k=5000 250.0/282 | fare err 0.83% | lsh 51 cand, 9 true, recall 1.00 | p95 1406 ms | lag 1496 | prod 1519/s
+restart 2026-01-01T05:00 | events 85,845 | hll 1695/1680 (0.9%) | dgim k=5000 1031.0/901 | fare err 0.07% | lsh 7 cand, 0 true, recall n/a | p95 1539 ms | lag 2981 | prod 1524/s
+restart 2026-01-01T06:00 | events 85,845 | hll 1666/1656 (0.6%) | dgim k=5000 1031.0/901 | fare err 0.07% | lsh 3 cand, 0 true, recall n/a | p95 1430 ms | lag 2981 | prod 1524/s
+restart 2026-01-01T07:00 | events 85,845 | hll 1501/1484 (1.2%) | dgim k=5000 1031.0/901 | fare err 0.07% | lsh 9 cand, 0 true, recall n/a | p95 1449 ms | lag 2981 | prod 1524/s
+restart 2026-01-01T08:00 | events 85,845 | hll 1296/1297 (0.1%) | dgim k=5000 1031.0/901 | fare err 0.07% | lsh 13 cand, 0 true, recall n/a | p95 1435 ms | lag 2981 | prod 1524/s
+restart 2026-01-01T09:00 | events 85,845 | hll 1500/1525 (1.6%) | dgim k=5000 1031.0/901 | fare err 0.07% | lsh 32 cand, 7 true, recall 0.71 | p95 1457 ms | lag 2981 | prod 1524/s
+restart 2026-01-01T10:00 | events 85,845 | hll 1879/1850 (1.6%) | dgim k=5000 1031.0/901 | fare err 0.07% | lsh 106 cand, 42 true, recall 0.64 | p95 1552 ms | lag 2981 | prod 1524/s
+restart 2026-01-01T11:00 | events 91,779 | hll 2149/2168 (0.9%) | dgim k=5000 457.0/519 | fare err 0.46% | lsh 251 cand, 151 true, recall 0.74 | p95 21412 ms | lag 1491 | prod 1524/s
+restart 2026-01-01T12:00 | events 94,751 | hll 2425/2432 (0.3%) | dgim k=5000 496.0/589 | fare err 0.26% | lsh 330 cand, 232 true, recall 0.67 | p95 20961 ms | lag 1500 | prod 1524/s
+final consumer done: wrote 14 windows (0 partial), skipped 0 reports already written, 0 half-matched windows left unwritten

@@ -1,0 +1,14 @@
+{
+  "run_id": "restart",
+  "stage": "stage3",
+  "updated_ts_ms": 1792068451578,
+  "last_batch_id": 81,
+  "events_processed": 99463,
+  "late_dropped": 188,
+  "bad_rows": 0,
+  "duplicates_marked": 1931,
+  "windows_closed": 14,
+  "open_windows": 7,
+  "watermark": "2026-01-01T13:58:56",
+  "eps": 1068.0
+}

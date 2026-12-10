@@ -1,0 +1,1 @@
+/Users/niischay/Desktop/BDA_Assignment_2/.venv/bin/python /Users/niischay/Desktop/BDA_Assignment_2/producer/producer.py --set run_id=demo-k100 --set partitions=4 --set producer_rate=1000 --set num_events=30000 --set data_path=/Users/niischay/Downloads/yellow_tripdata_2026-01.parquet --set 'dgim_query_ks=[100]' --set checkpoint_dir=checkpoints/demo-k100

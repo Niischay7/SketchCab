@@ -1,0 +1,30 @@
+{
+  "run_id": "HIGH",
+  "requested_rate": 10000,
+  "actual_rate": 10111.1,
+  "total_sent": 306057,
+  "duplicates_sent": 6057,
+  "delayed_sent": 5867,
+  "messages_per_partition": {
+    "0": 66228,
+    "1": 83654,
+    "2": 86288,
+    "3": 69887
+  },
+  "skew": 0.2819,
+  "originals_sent": 300000,
+  "events_in_input": 300000,
+  "key_mode": "pickup_zone",
+  "partitions": 4,
+  "duplicate_rate": 0.02,
+  "delayed_event_rate": 0.02,
+  "max_delay_seconds": 20,
+  "main_phase_seconds": 30.009,
+  "main_phase_messages": 303419,
+  "drain_seconds": 22.455,
+  "delivered": 306057,
+  "failed": 0,
+  "interrupted": false,
+  "final": true,
+  "seed": 42
+}

@@ -1,0 +1,166 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/10/15 17:38:47 WARN Utils: Your hostname, Niischays-MacBook-Air.local, resolves to a loopback address: 127.0.0.1; using 192.168.44.134 instead (on interface en0)
+26/10/15 17:38:47 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+:: loading settings :: url = jar:file:/Users/niischay/Desktop/BDA_Assignment_2/.venv/lib/python3.14/site-packages/pyspark/jars/ivy-2.5.3.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /Users/niischay/.ivy2.5.2/cache
+The jars for the packages stored in: /Users/niischay/.ivy2.5.2/jars
+org.apache.spark#spark-sql-kafka-0-10_2.13 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-6ad01470-689a-4ffb-a4d5-447b8fc23ff0;1.0
+	confs: [default]
+	found org.apache.spark#spark-sql-kafka-0-10_2.13;4.2.0 in spark-list
+	found org.apache.spark#spark-token-provider-kafka-0-10_2.13;4.2.0 in spark-list
+	found org.apache.kafka#kafka-clients;3.9.2 in central
+	found at.yawk.lz4#lz4-java;1.11.0 in spark-list
+	found org.xerial.snappy#snappy-java;1.1.10.8 in central
+	found org.slf4j#slf4j-api;2.0.17 in central
+	found org.apache.hadoop#hadoop-client-runtime;3.5.0 in central
+	found org.apache.hadoop#hadoop-client-api;3.5.0 in spark-list
+	found com.google.code.findbugs#jsr305;3.0.0 in spark-list
+	found org.scala-lang.modules#scala-parallel-collections_2.13;1.2.0 in central
+	found org.apache.commons#commons-pool2;2.13.1 in spark-list
+:: resolution report :: resolve 550ms :: artifacts dl 70ms
+	:: modules in use:
+	at.yawk.lz4#lz4-java;1.11.0 from spark-list in [default]
+	com.google.code.findbugs#jsr305;3.0.0 from spark-list in [default]
+	org.apache.commons#commons-pool2;2.13.1 from spark-list in [default]
+	org.apache.hadoop#hadoop-client-api;3.5.0 from spark-list in [default]
+	org.apache.hadoop#hadoop-client-runtime;3.5.0 from central in [default]
+	org.apache.kafka#kafka-clients;3.9.2 from central in [default]
+	org.apache.spark#spark-sql-kafka-0-10_2.13;4.2.0 from spark-list in [default]
+	org.apache.spark#spark-token-provider-kafka-0-10_2.13;4.2.0 from spark-list in [default]
+	org.scala-lang.modules#scala-parallel-collections_2.13;1.2.0 from central in [default]
+	org.slf4j#slf4j-api;2.0.17 from central in [default]
+	org.xerial.snappy#snappy-java;1.1.10.8 from central in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   11  |   0   |   0   |   0   ||   11  |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-6ad01470-689a-4ffb-a4d5-447b8fc23ff0
+	confs: [default]
+	0 artifacts copied, 11 already retrieved (0kB/6ms)
+26/10/15 17:38:48 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+/Users/niischay/Desktop/BDA_Assignment_2/.venv/lib/python3.14/site-packages/pyspark/testing/utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+26/10/15 17:38:54 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+stage1 running: taxi.raw -> taxi.clean, local[4], stats /Users/niischay/Desktop/BDA_Assignment_2/results/MEDIUM/stage1_stats.json, checkpoint /Users/niischay/Desktop/BDA_Assignment_2/checkpoints/MEDIUM/stage1
+batch 0: in 0, out 0, rejected 0, marked seen 0, 1.41s (0 ev/s) @1792066137510
+26/10/15 17:38:57 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 2729 milliseconds
+[Stage 0:>                                                          (0 + 4) / 4]                                                                                26/10/15 17:39:07 WARN TaskSetManager: [queryId = de7e3] [batchId = 1] Stage 8 contains a task of very large size (2194 KiB). The maximum recommended task size is 1000 KiB.
+[Stage 8:>                                                          (0 + 1) / 1]                                                                                batch 1: in 5883, out 5782, rejected 101, marked seen 2, 3.25s (1810 ev/s) @1792066148337
+26/10/15 17:39:08 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 3386 milliseconds
+[Stage 9:==============>                                            (1 + 3) / 4]                                                                                26/10/15 17:39:11 WARN TaskSetManager: [queryId = de7e3] [batchId = 2] Stage 17 contains a task of very large size (7450 KiB). The maximum recommended task size is 1000 KiB.
+batch 2: in 20099, out 19694, rejected 405, marked seen 192, 3.73s (5392 ev/s) @1792066152183
+26/10/15 17:39:12 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 3950 milliseconds
+[Stage 18:>                                                         (0 + 4) / 4]                                                                                26/10/15 17:39:15 WARN TaskSetManager: [queryId = de7e3] [batchId = 3] Stage 26 contains a task of very large size (8842 KiB). The maximum recommended task size is 1000 KiB.
+batch 3: in 23858, out 23382, rejected 476, marked seen 433, 3.42s (6984 ev/s) @1792066155887
+26/10/15 17:39:16 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 3686 milliseconds
+26/10/15 17:39:17 WARN TaskSetManager: [queryId = de7e3] [batchId = 4] Stage 35 contains a task of very large size (8215 KiB). The maximum recommended task size is 1000 KiB.
+batch 4: in 22284, out 21742, rejected 542, marked seen 437, 2.06s (10836 ev/s) @1792066158183
+26/10/15 17:39:18 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 2246 milliseconds
+26/10/15 17:39:19 WARN TaskSetManager: [queryId = de7e3] [batchId = 5] Stage 44 contains a task of very large size (5015 KiB). The maximum recommended task size is 1000 KiB.
+batch 5: in 13625, out 13267, rejected 358, marked seen 259, 1.08s (12585 ev/s) @1792066159448
+26/10/15 17:39:19 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1267 milliseconds
+26/10/15 17:39:20 WARN TaskSetManager: [queryId = de7e3] [batchId = 6] Stage 53 contains a task of very large size (2840 KiB). The maximum recommended task size is 1000 KiB.
+batch 6: in 7726, out 7499, rejected 227, marked seen 153, 1.06s (7285 ev/s) @1792066160697
+26/10/15 17:39:20 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1282 milliseconds
+26/10/15 17:39:21 WARN TaskSetManager: [queryId = de7e3] [batchId = 7] Stage 62 contains a task of very large size (2899 KiB). The maximum recommended task size is 1000 KiB.
+batch 7: in 7856, out 7655, rejected 201, marked seen 149, 0.95s (8252 ev/s) @1792066161894
+26/10/15 17:39:21 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1167 milliseconds
+26/10/15 17:39:22 WARN TaskSetManager: [queryId = de7e3] [batchId = 8] Stage 71 contains a task of very large size (2632 KiB). The maximum recommended task size is 1000 KiB.
+batch 8: in 7138, out 6945, rejected 193, marked seen 142, 0.67s (10596 ev/s) @1792066162746
+26/10/15 17:39:23 WARN TaskSetManager: [queryId = de7e3] [batchId = 9] Stage 80 contains a task of very large size (2038 KiB). The maximum recommended task size is 1000 KiB.
+batch 9: in 5492, out 5371, rejected 121, marked seen 103, 0.71s (7739 ev/s) @1792066163680
+26/10/15 17:39:24 WARN TaskSetManager: [queryId = de7e3] [batchId = 10] Stage 89 contains a task of very large size (1920 KiB). The maximum recommended task size is 1000 KiB.
+batch 10: in 5187, out 5054, rejected 133, marked seen 84, 0.58s (8994 ev/s) @1792066164407
+26/10/15 17:39:25 WARN TaskSetManager: [queryId = de7e3] [batchId = 11] Stage 98 contains a task of very large size (1798 KiB). The maximum recommended task size is 1000 KiB.
+batch 11: in 4831, out 4733, rejected 98, marked seen 84, 0.43s (11193 ev/s) @1792066165047
+26/10/15 17:39:25 WARN TaskSetManager: [queryId = de7e3] [batchId = 12] Stage 107 contains a task of very large size (1294 KiB). The maximum recommended task size is 1000 KiB.
+batch 12: in 3467, out 3403, rejected 64, marked seen 62, 0.44s (7870 ev/s) @1792066165780
+26/10/15 17:39:26 WARN TaskSetManager: [queryId = de7e3] [batchId = 13] Stage 116 contains a task of very large size (2057 KiB). The maximum recommended task size is 1000 KiB.
+batch 13: in 5565, out 5430, rejected 135, marked seen 125, 0.61s (9151 ev/s) @1792066166669
+26/10/15 17:39:27 WARN TaskSetManager: [queryId = de7e3] [batchId = 14] Stage 125 contains a task of very large size (2271 KiB). The maximum recommended task size is 1000 KiB.
+batch 14: in 6141, out 5996, rejected 145, marked seen 124, 0.46s (13477 ev/s) @1792066167518
+26/10/15 17:39:28 WARN TaskSetManager: [queryId = de7e3] [batchId = 15] Stage 134 contains a task of very large size (2252 KiB). The maximum recommended task size is 1000 KiB.
+batch 15: in 6075, out 5946, rejected 129, marked seen 122, 0.55s (11024 ev/s) @1792066168614
+26/10/15 17:39:29 WARN TaskSetManager: [queryId = de7e3] [batchId = 16] Stage 143 contains a task of very large size (2263 KiB). The maximum recommended task size is 1000 KiB.
+batch 16: in 6103, out 5975, rejected 128, marked seen 118, 0.47s (12863 ev/s) @1792066169541
+26/10/15 17:39:30 WARN TaskSetManager: [queryId = de7e3] [batchId = 17] Stage 152 contains a task of very large size (2251 KiB). The maximum recommended task size is 1000 KiB.
+batch 17: in 6081, out 5942, rejected 139, marked seen 129, 0.62s (9783 ev/s) @1792066170683
+26/10/15 17:39:31 WARN TaskSetManager: [queryId = de7e3] [batchId = 18] Stage 161 contains a task of very large size (2275 KiB). The maximum recommended task size is 1000 KiB.
+batch 18: in 6196, out 6007, rejected 189, marked seen 152, 0.55s (11340 ev/s) @1792066171606
+26/10/15 17:39:32 WARN TaskSetManager: [queryId = de7e3] [batchId = 19] Stage 170 contains a task of very large size (2247 KiB). The maximum recommended task size is 1000 KiB.
+batch 19: in 6098, out 5935, rejected 163, marked seen 137, 0.55s (11017 ev/s) @1792066172616
+26/10/15 17:39:33 WARN TaskSetManager: [queryId = de7e3] [batchId = 20] Stage 179 contains a task of very large size (2263 KiB). The maximum recommended task size is 1000 KiB.
+batch 20: in 6126, out 5975, rejected 151, marked seen 159, 0.66s (9351 ev/s) @1792066173727
+26/10/15 17:39:34 WARN TaskSetManager: [queryId = de7e3] [batchId = 21] Stage 188 contains a task of very large size (2285 KiB). The maximum recommended task size is 1000 KiB.
+batch 21: in 6196, out 6032, rejected 164, marked seen 179, 0.61s (10162 ev/s) @1792066174680
+26/10/15 17:39:35 WARN TaskSetManager: [queryId = de7e3] [batchId = 22] Stage 197 contains a task of very large size (2257 KiB). The maximum recommended task size is 1000 KiB.
+batch 22: in 6127, out 5956, rejected 171, marked seen 152, 0.57s (10711 ev/s) @1792066175635
+26/10/15 17:39:36 WARN TaskSetManager: [queryId = de7e3] [batchId = 23] Stage 206 contains a task of very large size (2235 KiB). The maximum recommended task size is 1000 KiB.
+batch 23: in 6075, out 5899, rejected 176, marked seen 151, 0.38s (16085 ev/s) @1792066176437
+26/10/15 17:39:37 WARN TaskSetManager: [queryId = de7e3] [batchId = 24] Stage 215 contains a task of very large size (2244 KiB). The maximum recommended task size is 1000 KiB.
+batch 24: in 6113, out 5922, rejected 191, marked seen 167, 0.43s (14178 ev/s) @1792066177492
+26/10/15 17:39:38 WARN TaskSetManager: [queryId = de7e3] [batchId = 25] Stage 224 contains a task of very large size (2257 KiB). The maximum recommended task size is 1000 KiB.
+batch 25: in 6152, out 5955, rejected 197, marked seen 169, 0.42s (14631 ev/s) @1792066178485
+26/10/15 17:39:39 WARN TaskSetManager: [queryId = de7e3] [batchId = 26] Stage 233 contains a task of very large size (2248 KiB). The maximum recommended task size is 1000 KiB.
+batch 26: in 6068, out 5929, rejected 139, marked seen 169, 0.49s (12491 ev/s) @1792066179545
+26/10/15 17:39:40 WARN TaskSetManager: [queryId = de7e3] [batchId = 27] Stage 242 contains a task of very large size (2279 KiB). The maximum recommended task size is 1000 KiB.
+batch 27: in 6152, out 6010, rejected 142, marked seen 177, 0.38s (16070 ev/s) @1792066180445
+26/10/15 17:39:41 WARN TaskSetManager: [queryId = de7e3] [batchId = 28] Stage 251 contains a task of very large size (2264 KiB). The maximum recommended task size is 1000 KiB.
+batch 28: in 6130, out 5971, rejected 159, marked seen 181, 0.39s (15659 ev/s) @1792066181456
+26/10/15 17:39:42 WARN TaskSetManager: [queryId = de7e3] [batchId = 29] Stage 260 contains a task of very large size (2256 KiB). The maximum recommended task size is 1000 KiB.
+batch 29: in 6065, out 5947, rejected 118, marked seen 196, 0.40s (15020 ev/s) @1792066182467
+26/10/15 17:39:43 WARN TaskSetManager: [queryId = de7e3] [batchId = 30] Stage 269 contains a task of very large size (2285 KiB). The maximum recommended task size is 1000 KiB.
+batch 30: in 6167, out 6030, rejected 137, marked seen 234, 0.45s (13795 ev/s) @1792066183517
+26/10/15 17:39:44 WARN TaskSetManager: [queryId = de7e3] [batchId = 31] Stage 278 contains a task of very large size (2244 KiB). The maximum recommended task size is 1000 KiB.
+batch 31: in 6101, out 5927, rejected 174, marked seen 218, 0.39s (15501 ev/s) @1792066184454
+26/10/15 17:39:45 WARN TaskSetManager: [queryId = de7e3] [batchId = 32] Stage 287 contains a task of very large size (2259 KiB). The maximum recommended task size is 1000 KiB.
+batch 32: in 6122, out 5966, rejected 156, marked seen 219, 0.39s (15587 ev/s) @1792066185453
+26/10/15 17:39:46 WARN TaskSetManager: [queryId = de7e3] [batchId = 33] Stage 296 contains a task of very large size (2249 KiB). The maximum recommended task size is 1000 KiB.
+batch 33: in 6112, out 5939, rejected 173, marked seen 240, 0.42s (14619 ev/s) @1792066186479
+26/10/15 17:39:47 WARN TaskSetManager: [queryId = de7e3] [batchId = 34] Stage 305 contains a task of very large size (2251 KiB). The maximum recommended task size is 1000 KiB.
+batch 34: in 6123, out 5944, rejected 179, marked seen 275, 0.40s (15423 ev/s) @1792066187465
+26/10/15 17:39:48 WARN TaskSetManager: [queryId = de7e3] [batchId = 35] Stage 314 contains a task of very large size (2262 KiB). The maximum recommended task size is 1000 KiB.
+batch 35: in 6158, out 5973, rejected 185, marked seen 302, 0.36s (17264 ev/s) @1792066188422
+26/10/15 17:39:49 WARN TaskSetManager: [queryId = de7e3] [batchId = 36] Stage 323 contains a task of very large size (2241 KiB). The maximum recommended task size is 1000 KiB.
+batch 36: in 6077, out 5917, rejected 160, marked seen 326, 0.42s (14504 ev/s) @1792066189484
+26/10/15 17:39:50 WARN TaskSetManager: [queryId = de7e3] [batchId = 37] Stage 332 contains a task of very large size (2255 KiB). The maximum recommended task size is 1000 KiB.
+batch 37: in 6129, out 5953, rejected 176, marked seen 320, 0.40s (15456 ev/s) @1792066190471
+26/10/15 17:39:51 WARN TaskSetManager: [queryId = de7e3] [batchId = 38] Stage 341 contains a task of very large size (2269 KiB). The maximum recommended task size is 1000 KiB.
+batch 38: in 6189, out 5990, rejected 199, marked seen 385, 0.39s (15990 ev/s) @1792066191455
+26/10/15 17:39:52 WARN TaskSetManager: [queryId = de7e3] [batchId = 39] Stage 350 contains a task of very large size (2261 KiB). The maximum recommended task size is 1000 KiB.
+batch 39: in 6115, out 5964, rejected 151, marked seen 350, 0.38s (16131 ev/s) @1792066192445
+26/10/15 17:39:53 WARN TaskSetManager: [queryId = de7e3] [batchId = 40] Stage 359 contains a task of very large size (2260 KiB). The maximum recommended task size is 1000 KiB.
+batch 40: in 6138, out 5963, rejected 175, marked seen 409, 0.37s (16592 ev/s) @1792066193435
+26/10/15 17:39:54 WARN TaskSetManager: [queryId = de7e3] [batchId = 41] Stage 368 contains a task of very large size (2235 KiB). The maximum recommended task size is 1000 KiB.
+batch 41: in 6071, out 5895, rejected 176, marked seen 390, 0.38s (15789 ev/s) @1792066194450
+batch 42: in 256, out 251, rejected 5, marked seen 120, 0.31s (839 ev/s) @1792066195370
+batch 43: in 214, out 211, rejected 3, marked seen 100, 0.24s (896 ev/s) @1792066196304
+batch 44: in 177, out 171, rejected 6, marked seen 87, 0.29s (602 ev/s) @1792066197353
+batch 45: in 129, out 127, rejected 2, marked seen 29, 0.27s (477 ev/s) @1792066198341
+batch 46: in 110, out 108, rejected 2, marked seen 18, 0.30s (364 ev/s) @1792066199368
+batch 47: in 101, out 101, rejected 0, marked seen 11, 0.29s (345 ev/s) @1792066200372
+batch 48: in 85, out 81, rejected 4, marked seen 6, 0.33s (261 ev/s) @1792066201397
+batch 49: in 78, out 77, rejected 1, marked seen 3, 0.30s (260 ev/s) @1792066202363
+batch 50: in 88, out 87, rejected 1, marked seen 7, 0.42s (211 ev/s) @1792066203480
+batch 51: in 65, out 63, rejected 2, marked seen 5, 0.35s (188 ev/s) @1792066204416
+batch 52: in 58, out 53, rejected 5, marked seen 6, 0.26s (226 ev/s) @1792066205324
+batch 53: in 46, out 46, rejected 0, marked seen 2, 0.44s (104 ev/s) @1792066206508
+batch 54: in 54, out 52, rejected 2, marked seen 5, 0.36s (148 ev/s) @1792066207428
+batch 55: in 49, out 47, rejected 2, marked seen 5, 0.29s (168 ev/s) @1792066208355
+batch 56: in 43, out 41, rejected 2, marked seen 4, 0.59s (74 ev/s) @1792066209650
+batch 57: in 29, out 29, rejected 0, marked seen 3, 0.38s (76 ev/s) @1792066210448
+batch 58: in 20, out 19, rejected 1, marked seen 1, 0.48s (42 ev/s) @1792066211543
+batch 59: in 16, out 15, rejected 1, marked seen 0, 0.49s (32 ev/s) @1792066212554
+batch 60: in 16, out 16, rejected 0, marked seen 1, 0.70s (23 ev/s) @1792066213765
+batch 61: in 2, out 2, rejected 0, marked seen 0, 0.72s (3 ev/s) @1792066214778
+[Stage 549:>                                                        (0 + 1) / 1]                                                                                batch 62: in 1, out 1, rejected 0, marked seen 1, 0.66s (2 ev/s) @1792066216720
+stopping ...
+26/10/15 17:40:47 WARN DAGScheduler: Failed to cancel job group 9250a546-22bf-4201-96d6-cd10c53ef92a. Cannot find active jobs for it.
+26/10/15 17:40:47 WARN DAGScheduler: Failed to cancel job group 9250a546-22bf-4201-96d6-cd10c53ef92a. Cannot find active jobs for it.

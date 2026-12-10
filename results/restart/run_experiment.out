@@ -1,0 +1,42 @@
+[   0.1s] 1/9 check_prereqs.sh
+[   4.0s] 2/9 starting Kafka (scripts/kafka_start.sh)
+[   9.3s] 3/9 recreating topics (4 partitions for raw and clean)
+[  10.4s] 4/9 checkpoint wiped (/Users/niischay/Desktop/BDA_Assignment_2/checkpoints/restart); 5/9 starting stage1, stage2, stage3, final consumer
+[  19.4s]    stage1 is ready (pid 7033)
+[  19.4s]    stage2 is ready (pid 7034)
+[  19.4s]    stage3 is ready (pid 7035)
+[  19.4s]    final_consumer is ready (pid 7036)
+[  21.4s] 6/9 producer: 100000 events at 1500/s, key_mode pickup_zone
+[  36.6s]    producing: 14998 messages sent so far at 1499.6/s
+[  51.7s]    producing: 37879 messages sent so far at 1514.6/s
+[  66.8s]    producing: 60821 messages sent so far at 1520.2/s
+[  81.9s]    producing: 83777 messages sent so far at 1522.9/s
+[  97.0s]    producing: 99073 messages sent so far at 1524.0/s
+[ 111.1s]    producer done: 101982 messages at 1523.7/s (1982 duplicates, 1939 delayed)
+[ 111.1s] 7/9 waiting for lag 0 on taxi.raw and taxi.clean and for every reported window to be written
+[ 115.1s]    lag raw 0 | clean: stage1 0, stage2 10, stage3 10 | windows reported 14 (stage2) / 14 (stage3), written 14
+[ 121.1s]    lag raw 0 | clean: stage1 0, stage2 0, stage3 0 | windows reported 14 (stage2) / 14 (stage3), written 14
+[ 127.2s]    lag raw 0 | clean: stage1 0, stage2 0, stage3 0 | windows reported 14 (stage2) / 14 (stage3), written 14
+[ 133.2s]    lag raw 0 | clean: stage1 0, stage2 0, stage3 0 | windows reported 14 (stage2) / 14 (stage3), written 14
+[ 133.2s]    done: lag 0 everywhere, 14 windows in results.jsonl
+[ 133.2s] 8/9 scripts/eval_bloom.py
+[ 134.5s] 9/9 stopping
+[ 135.5s]    stopped final_consumer
+[ 137.3s]    stopped stage3
+[ 138.6s]    stopped stage1
+[ 140.4s]    stopped restarted stage2 (pid 9958)
+[ 141.4s]    stopped Kafka (this script started it)
+
+====================================================================================================
+RUN restart finished in 141.5 s
+  settings : 4 partitions, 4 consumers, key pickup_zone, 1500/s requested, 100000 events, lateness 21600 s
+  producer : 1523.7/s actual, 101982 messages (1982 duplicates, 1939 delayed), busiest partition 0.2794, per partition {'0': 22820, '1': 27338, '2': 28494, '3': 23330}
+  stage 1  : 101982 in, 99651 out, 2331 rejected, 1937 marked seen before, 1115.1 events/s
+  bloom    : observed FP rate 0.0, FN rate 0.0, 0 false positives (m=1917012, k=7, inserted 97714)
+  stage 2  : 99503 processed, 148 late dropped, 14 windows closed, 1437.5 events/s
+  stage 3  : 99463 processed, 188 late dropped, 14 windows closed
+  windows  : 14 lines in results.jsonl (14 from stage 2, 14 from stage 3); 7 still open at the end of the stream, not reported
+  quality  : HLL error mean 0.873% (max 2.0473%), DGIM error mean 15.3795%, sampling error mean 0.5617%, LSH recall 20x5 0.6971, 25x4 0.9057
+  latency  : p50 mean 3691.8214 ms, worst p95 21412.0 ms; peak lag taxi.clean 5259, taxi.raw 1593
+  files    : /Users/niischay/Desktop/BDA_Assignment_2/results/restart  (logs, pids, stats, run_summary.json), /Users/niischay/Desktop/BDA_Assignment_2/results/results.jsonl
+====================================================================================================

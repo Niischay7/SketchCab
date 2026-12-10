@@ -1,0 +1,203 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/10/15 12:29:25 WARN Utils: Your hostname, Niischays-MacBook-Air.local, resolves to a loopback address: 127.0.0.1; using 192.168.44.134 instead (on interface en0)
+26/10/15 12:29:25 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+:: loading settings :: url = jar:file:/Users/niischay/Desktop/BDA_Assignment_2/.venv/lib/python3.14/site-packages/pyspark/jars/ivy-2.5.3.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /Users/niischay/.ivy2.5.2/cache
+The jars for the packages stored in: /Users/niischay/.ivy2.5.2/jars
+org.apache.spark#spark-sql-kafka-0-10_2.13 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-15ad143f-659e-426f-bf93-c52b362b594a;1.0
+	confs: [default]
+	found org.apache.spark#spark-sql-kafka-0-10_2.13;4.2.0 in spark-list
+	found org.apache.spark#spark-token-provider-kafka-0-10_2.13;4.2.0 in spark-list
+	found org.apache.kafka#kafka-clients;3.9.2 in central
+	found at.yawk.lz4#lz4-java;1.11.0 in spark-list
+	found org.xerial.snappy#snappy-java;1.1.10.8 in central
+	found org.slf4j#slf4j-api;2.0.17 in central
+	found org.apache.hadoop#hadoop-client-runtime;3.5.0 in central
+	found org.apache.hadoop#hadoop-client-api;3.5.0 in spark-list
+	found com.google.code.findbugs#jsr305;3.0.0 in spark-list
+	found org.scala-lang.modules#scala-parallel-collections_2.13;1.2.0 in central
+	found org.apache.commons#commons-pool2;2.13.1 in spark-list
+:: resolution report :: resolve 629ms :: artifacts dl 16ms
+	:: modules in use:
+	at.yawk.lz4#lz4-java;1.11.0 from spark-list in [default]
+	com.google.code.findbugs#jsr305;3.0.0 from spark-list in [default]
+	org.apache.commons#commons-pool2;2.13.1 from spark-list in [default]
+	org.apache.hadoop#hadoop-client-api;3.5.0 from spark-list in [default]
+	org.apache.hadoop#hadoop-client-runtime;3.5.0 from central in [default]
+	org.apache.kafka#kafka-clients;3.9.2 from central in [default]
+	org.apache.spark#spark-sql-kafka-0-10_2.13;4.2.0 from spark-list in [default]
+	org.apache.spark#spark-token-provider-kafka-0-10_2.13;4.2.0 from spark-list in [default]
+	org.scala-lang.modules#scala-parallel-collections_2.13;1.2.0 from central in [default]
+	org.slf4j#slf4j-api;2.0.17 from central in [default]
+	org.xerial.snappy#snappy-java;1.1.10.8 from central in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   11  |   0   |   0   |   0   ||   11  |   0   |
+	---------------------------------------------------------------------
+
+:: problems summary ::
+:::: ERRORS
+	unknown resolver null
+
+	unknown resolver null
+
+
+:: USE VERBOSE OR DEBUG MESSAGE LEVEL FOR MORE DETAILS
+:: retrieving :: org.apache.spark#spark-submit-parent-15ad143f-659e-426f-bf93-c52b362b594a
+	confs: [default]
+	0 artifacts copied, 11 already retrieved (0kB/7ms)
+26/10/15 12:29:26 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+/Users/niischay/Desktop/BDA_Assignment_2/.venv/lib/python3.14/site-packages/pyspark/testing/utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+26/10/15 12:29:32 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+stage3 running: taxi.clean -> taxi.lsh, local[1], settings 20x5, 25x4 on 100 shared hashes, threshold 0.5, min trips 20, lateness 21600s, state /Users/niischay/Desktop/BDA_Assignment_2/checkpoints/P2/stage3_state.pkl
+batch 0: 0 rows, accepted 0, late 0, windows closed 0, open windows 0, 0.62s @1792047574910
+26/10/15 12:29:35 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1950 milliseconds
+[Stage 0:>                                                          (0 + 1) / 4][Stage 0:==============>                                            (1 + 1) / 4][Stage 0:============================================>              (3 + 1) / 4]                                                                                batch 1: 951 rows, accepted 951, late 0, windows closed 0, open windows 2, 2.30s @1792047587417
+26/10/15 12:29:47 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 2625 milliseconds
+[Stage 3:>                                                          (0 + 1) / 4][Stage 3:==============>                                            (1 + 1) / 4][Stage 3:=============================>                             (2 + 1) / 4][Stage 3:============================================>              (3 + 1) / 4]                                                                                batch 2: 15055 rows, accepted 15055, late 0, windows closed 0, open windows 3, 1.85s @1792047589687
+26/10/15 12:29:49 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 2199 milliseconds
+[Stage 6:==============>                                            (1 + 1) / 4][Stage 6:=============================>                             (2 + 1) / 4]                                                                                batch 3: 14066 rows, accepted 14066, late 0, windows closed 0, open windows 5, 1.19s @1792047591196
+26/10/15 12:29:51 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1479 milliseconds
+[Stage 9:==============>                                            (1 + 1) / 4]                                                                                [Stage 12:>                                                         (0 + 1) / 1]                                                                                  window 2025-12-31T23:00:00: 0 active zones, 0 true pairs; 20x5: 0 candidates, recall None, lsh 0.347 ms; 25x4: 0 candidates, recall None, lsh 0.376 ms; exact 0.009 ms
+  window 2026-01-01T00:00:00: 73 active zones, 367 true pairs; 20x5: 337 candidates, recall 0.5749, lsh 8.023 ms; 25x4: 645 candidates, recall 0.842, lsh 9.962 ms; exact 16.581 ms
+batch 4: 12581 rows, accepted 12581, late 0, windows closed 2, open windows 7, 2.68s @1792047594080
+26/10/15 12:29:54 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 2852 milliseconds
+[Stage 13:==============>                                           (1 + 1) / 4][Stage 13:===========================================>              (3 + 1) / 4]                                                                                  window 2026-01-01T01:00:00: 82 active zones, 385 true pairs; 20x5: 350 candidates, recall 0.6104, lsh 12.444 ms; 25x4: 754 candidates, recall 0.8805, lsh 15.486 ms; exact 19.828 ms
+  window 2026-01-01T02:00:00: 75 active zones, 168 true pairs; 20x5: 228 candidates, recall 0.625, lsh 6.725 ms; 25x4: 558 candidates, recall 0.881, lsh 10.64 ms; exact 12.618 ms
+  window 2026-01-01T03:00:00: 72 active zones, 89 true pairs; 20x5: 179 candidates, recall 0.7079, lsh 5.448 ms; 25x4: 373 candidates, recall 0.8764, lsh 9.325 ms; exact 13.428 ms
+  window 2026-01-01T04:00:00: 54 active zones, 8 true pairs; 20x5: 55 candidates, recall 1.0, lsh 3.557 ms; 25x4: 166 candidates, recall 1.0, lsh 4.412 ms; exact 7.544 ms
+  window 2026-01-01T05:00:00: 36 active zones, 0 true pairs; 20x5: 7 candidates, recall None, lsh 1.578 ms; 25x4: 23 candidates, recall None, lsh 1.701 ms; exact 2.412 ms
+  window 2026-01-01T06:00:00: 36 active zones, 0 true pairs; 20x5: 3 candidates, recall None, lsh 3.01 ms; 25x4: 25 candidates, recall None, lsh 2.525 ms; exact 2.115 ms
+  window 2026-01-01T07:00:00: 34 active zones, 0 true pairs; 20x5: 7 candidates, recall None, lsh 3.147 ms; 25x4: 29 candidates, recall None, lsh 3.303 ms; exact 1.321 ms
+batch 5: 24440 rows, accepted 24402, late 38, windows closed 7, open windows 7, 1.26s @1792047595515
+26/10/15 12:29:55 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1449 milliseconds
+  window 2026-01-01T08:00:00: 30 active zones, 0 true pairs; 20x5: 13 candidates, recall None, lsh 1.632 ms; 25x4: 45 candidates, recall None, lsh 1.795 ms; exact 1.747 ms
+batch 6: 5349 rows, accepted 5291, late 58, windows closed 1, open windows 7, 0.34s @1792047596038
+[Stage 21:===========================================>              (3 + 1) / 4]                                                                                  window 2026-01-01T09:00:00: 38 active zones, 5 true pairs; 20x5: 29 candidates, recall 0.4, lsh 2.043 ms; 25x4: 121 candidates, recall 0.8, lsh 2.536 ms; exact 3.222 ms
+batch 7: 4914 rows, accepted 4883, late 31, windows closed 1, open windows 7, 0.79s @1792047597043
+  window 2026-01-01T10:00:00: 41 active zones, 38 true pairs; 20x5: 106 candidates, recall 0.6579, lsh 2.399 ms; 25x4: 272 candidates, recall 0.9474, lsh 3.489 ms; exact 2.411 ms
+batch 8: 5972 rows, accepted 5933, late 39, windows closed 1, open windows 7, 0.73s @1792047597964
+[Stage 29:==============>                                           (1 + 1) / 4]                                                                                  window 2026-01-01T11:00:00: 51 active zones, 150 true pairs; 20x5: 249 candidates, recall 0.74, lsh 4.443 ms; 25x4: 408 candidates, recall 0.9333, lsh 5.13 ms; exact 4.73 ms
+batch 9: 5870 rows, accepted 5816, late 54, windows closed 1, open windows 7, 0.77s @1792047598867
+[Stage 33:==============>                                           (1 + 1) / 4]                                                                                  window 2026-01-01T12:00:00: 56 active zones, 233 true pairs; 20x5: 318 candidates, recall 0.6567, lsh 4.152 ms; 25x4: 579 candidates, recall 0.9142, lsh 5.477 ms; exact 7.573 ms
+batch 10: 5926 rows, accepted 5869, late 57, windows closed 1, open windows 7, 0.77s @1792047599844
+  window 2026-01-01T13:00:00: 53 active zones, 232 true pairs; 20x5: 360 candidates, recall 0.7759, lsh 4.204 ms; 25x4: 644 candidates, recall 0.931, lsh 5.625 ms; exact 7.08 ms
+batch 11: 6014 rows, accepted 5948, late 66, windows closed 1, open windows 7, 0.69s @1792047600753
+  window 2026-01-01T14:00:00: 55 active zones, 235 true pairs; 20x5: 392 candidates, recall 0.7957, lsh 4.923 ms; 25x4: 690 candidates, recall 0.9489, lsh 6.687 ms; exact 5.333 ms
+  window 2026-01-01T15:00:00: 56 active zones, 235 true pairs; 20x5: 338 candidates, recall 0.7106, lsh 6.566 ms; 25x4: 688 candidates, recall 0.9532, lsh 9.052 ms; exact 7.124 ms
+batch 12: 5912 rows, accepted 5844, late 68, windows closed 2, open windows 7, 0.65s @1792047601712
+  window 2026-01-01T16:00:00: 56 active zones, 172 true pairs; 20x5: 332 candidates, recall 0.7674, lsh 3.29 ms; 25x4: 684 candidates, recall 0.936, lsh 4.949 ms; exact 5.384 ms
+  window 2026-01-01T17:00:00: 54 active zones, 186 true pairs; 20x5: 326 candidates, recall 0.7688, lsh 2.979 ms; 25x4: 594 candidates, recall 0.9731, lsh 4.181 ms; exact 5.053 ms
+batch 13: 5980 rows, accepted 5904, late 76, windows closed 2, open windows 7, 0.66s @1792047602722
+  window 2026-01-01T18:00:00: 52 active zones, 168 true pairs; 20x5: 331 candidates, recall 0.7857, lsh 4.506 ms; 25x4: 545 candidates, recall 0.9286, lsh 5.807 ms; exact 7.093 ms
+  window 2026-01-01T19:00:00: 48 active zones, 75 true pairs; 20x5: 195 candidates, recall 0.7467, lsh 2.976 ms; 25x4: 401 candidates, recall 0.9467, lsh 4.023 ms; exact 5.399 ms
+  window 2026-01-01T20:00:00: 47 active zones, 76 true pairs; 20x5: 147 candidates, recall 0.6974, lsh 2.187 ms; 25x4: 354 candidates, recall 0.9342, lsh 3.018 ms; exact 4.395 ms
+  window 2026-01-01T21:00:00: 43 active zones, 65 true pairs; 20x5: 167 candidates, recall 0.7846, lsh 1.941 ms; 25x4: 348 candidates, recall 0.9692, lsh 2.658 ms; exact 3.065 ms
+  window 2026-01-01T22:00:00: 40 active zones, 19 true pairs; 20x5: 70 candidates, recall 0.6842, lsh 1.4 ms; 25x4: 198 candidates, recall 0.8947, lsh 1.923 ms; exact 2.767 ms
+  window 2026-01-01T23:00:00: 31 active zones, 3 true pairs; 20x5: 41 candidates, recall 1.0, lsh 1.132 ms; 25x4: 99 candidates, recall 1.0, lsh 1.273 ms; exact 1.573 ms
+batch 14: 5963 rows, accepted 5855, late 108, windows closed 6, open windows 7, 0.61s @1792047603678
+  window 2026-01-02T00:00:00: 27 active zones, 0 true pairs; 20x5: 6 candidates, recall None, lsh 1.09 ms; 25x4: 29 candidates, recall None, lsh 1.216 ms; exact 1.33 ms
+  window 2026-01-02T01:00:00: 15 active zones, 0 true pairs; 20x5: 0 candidates, recall None, lsh 0.518 ms; 25x4: 10 candidates, recall None, lsh 0.587 ms; exact 0.394 ms
+  window 2026-01-02T02:00:00: 8 active zones, 0 true pairs; 20x5: 0 candidates, recall None, lsh 0.297 ms; 25x4: 1 candidates, recall None, lsh 0.317 ms; exact 0.124 ms
+batch 15: 5957 rows, accepted 5760, late 197, windows closed 3, open windows 7, 0.54s @1792047604614
+  window 2026-01-02T03:00:00: 4 active zones, 0 true pairs; 20x5: 0 candidates, recall None, lsh 0.293 ms; 25x4: 0 candidates, recall None, lsh 0.293 ms; exact 0.029 ms
+batch 16: 6005 rows, accepted 5787, late 218, windows closed 1, open windows 7, 0.54s @1792047605613
+  window 2026-01-02T04:00:00: 2 active zones, 0 true pairs; 20x5: 0 candidates, recall None, lsh 0.181 ms; 25x4: 0 candidates, recall None, lsh 0.18 ms; exact 0.009 ms
+batch 17: 6003 rows, accepted 5822, late 181, windows closed 1, open windows 7, 0.50s @1792047606560
+  window 2026-01-02T05:00:00: 4 active zones, 0 true pairs; 20x5: 0 candidates, recall None, lsh 0.247 ms; 25x4: 1 candidates, recall None, lsh 0.253 ms; exact 0.027 ms
+batch 18: 5988 rows, accepted 5861, late 127, windows closed 1, open windows 7, 0.50s @1792047607564
+  window 2026-01-02T06:00:00: 23 active zones, 1 true pairs; 20x5: 20 candidates, recall 1.0, lsh 0.734 ms; 25x4: 52 candidates, recall 1.0, lsh 0.824 ms; exact 0.526 ms
+batch 19: 5946 rows, accepted 5854, late 92, windows closed 1, open windows 7, 0.52s @1792047608584
+  window 2026-01-02T07:00:00: 28 active zones, 8 true pairs; 20x5: 46 candidates, recall 0.75, lsh 0.945 ms; 25x4: 122 candidates, recall 0.875, lsh 1.172 ms; exact 0.941 ms
+batch 20: 6032 rows, accepted 5943, late 89, windows closed 1, open windows 7, 0.50s @1792047609568
+  window 2026-01-02T08:00:00: 36 active zones, 27 true pairs; 20x5: 67 candidates, recall 0.4074, lsh 1.274 ms; 25x4: 202 candidates, recall 0.8889, lsh 1.702 ms; exact 1.71 ms
+batch 21: 5930 rows, accepted 5842, late 88, windows closed 1, open windows 7, 0.53s @1792047610602
+  window 2026-01-02T09:00:00: 42 active zones, 51 true pairs; 20x5: 121 candidates, recall 0.5882, lsh 1.501 ms; 25x4: 288 candidates, recall 0.8824, lsh 2.032 ms; exact 2.402 ms
+batch 22: 5986 rows, accepted 5918, late 68, windows closed 1, open windows 7, 0.50s @1792047611571
+  window 2026-01-02T10:00:00: 48 active zones, 110 true pairs; 20x5: 160 candidates, recall 0.5455, lsh 1.936 ms; 25x4: 355 candidates, recall 0.9, lsh 2.636 ms; exact 3.293 ms
+batch 23: 5930 rows, accepted 5854, late 76, windows closed 1, open windows 7, 0.52s @1792047612578
+  window 2026-01-02T11:00:00: 50 active zones, 140 true pairs; 20x5: 240 candidates, recall 0.6786, lsh 2.299 ms; 25x4: 502 candidates, recall 0.9214, lsh 3.201 ms; exact 3.764 ms
+batch 24: 5947 rows, accepted 5866, late 81, windows closed 1, open windows 7, 0.51s @1792047613581
+batch 25: 5982 rows, accepted 5906, late 76, windows closed 0, open windows 7, 0.45s @1792047614519
+  window 2026-01-02T12:00:00: 50 active zones, 171 true pairs; 20x5: 298 candidates, recall 0.7602, lsh 2.517 ms; 25x4: 525 candidates, recall 0.9474, lsh 3.333 ms; exact 3.897 ms
+batch 26: 5858 rows, accepted 5782, late 76, windows closed 1, open windows 7, 0.50s @1792047615573
+  window 2026-01-02T13:00:00: 50 active zones, 170 true pairs; 20x5: 306 candidates, recall 0.7412, lsh 2.599 ms; 25x4: 560 candidates, recall 0.9647, lsh 3.525 ms; exact 3.994 ms
+  window 2026-01-02T14:00:00: 53 active zones, 194 true pairs; 20x5: 304 candidates, recall 0.7423, lsh 2.566 ms; 25x4: 610 candidates, recall 0.9742, lsh 3.813 ms; exact 4.471 ms
+batch 27: 5945 rows, accepted 5877, late 68, windows closed 2, open windows 7, 0.50s @1792047616574
+  window 2026-01-02T15:00:00: 56 active zones, 229 true pairs; 20x5: 330 candidates, recall 0.7642, lsh 2.849 ms; 25x4: 651 candidates, recall 0.9607, lsh 4.298 ms; exact 4.943 ms
+batch 28: 5983 rows, accepted 5899, late 84, windows closed 1, open windows 7, 0.53s @1792047617599
+  window 2026-01-02T16:00:00: 53 active zones, 189 true pairs; 20x5: 344 candidates, recall 0.7831, lsh 2.858 ms; 25x4: 581 candidates, recall 0.9365, lsh 3.824 ms; exact 4.548 ms
+batch 29: 5976 rows, accepted 5896, late 80, windows closed 1, open windows 7, 0.51s @1792047618577
+  window 2026-01-02T17:00:00: 54 active zones, 204 true pairs; 20x5: 278 candidates, recall 0.6716, lsh 5.125 ms; 25x4: 551 candidates, recall 0.8922, lsh 6.386 ms; exact 4.687 ms
+batch 30: 5985 rows, accepted 5898, late 87, windows closed 1, open windows 7, 0.50s @1792047619563
+  window 2026-01-02T18:00:00: 53 active zones, 283 true pairs; 20x5: 407 candidates, recall 0.7668, lsh 3.12 ms; 25x4: 725 candidates, recall 0.9611, lsh 4.349 ms; exact 4.726 ms
+  window 2026-01-02T19:00:00: 50 active zones, 157 true pairs; 20x5: 333 candidates, recall 0.707, lsh 5.217 ms; 25x4: 540 candidates, recall 0.9236, lsh 6.127 ms; exact 4.269 ms
+batch 31: 5923 rows, accepted 5830, late 93, windows closed 2, open windows 7, 0.52s @1792047620584
+  window 2026-01-02T20:00:00: 48 active zones, 113 true pairs; 20x5: 244 candidates, recall 0.7788, lsh 4.338 ms; 25x4: 469 candidates, recall 0.9469, lsh 5.737 ms; exact 6.417 ms
+  window 2026-01-02T21:00:00: 46 active zones, 126 true pairs; 20x5: 231 candidates, recall 0.8333, lsh 3.035 ms; 25x4: 412 candidates, recall 0.9286, lsh 4.005 ms; exact 4.874 ms
+  window 2026-01-02T22:00:00: 49 active zones, 102 true pairs; 20x5: 199 candidates, recall 0.7647, lsh 2.427 ms; 25x4: 402 candidates, recall 0.9412, lsh 3.342 ms; exact 4.502 ms
+  window 2026-01-02T23:00:00: 48 active zones, 51 true pairs; 20x5: 153 candidates, recall 0.5294, lsh 2.2 ms; 25x4: 308 candidates, recall 0.8431, lsh 2.945 ms; exact 4.464 ms
+  window 2026-01-03T00:00:00: 40 active zones, 21 true pairs; 20x5: 74 candidates, recall 0.5714, lsh 1.514 ms; 25x4: 197 candidates, recall 0.8571, lsh 1.928 ms; exact 2.982 ms
+batch 32: 5968 rows, accepted 5871, late 97, windows closed 5, open windows 7, 0.64s @1792047621705
+  window 2026-01-03T01:00:00: 32 active zones, 8 true pairs; 20x5: 35 candidates, recall 1.0, lsh 1.156 ms; 25x4: 103 candidates, recall 0.75, lsh 1.401 ms; exact 1.586 ms
+  window 2026-01-03T02:00:00: 26 active zones, 6 true pairs; 20x5: 12 candidates, recall 0.5, lsh 0.711 ms; 25x4: 34 candidates, recall 0.8333, lsh 0.828 ms; exact 0.963 ms
+batch 33: 5974 rows, accepted 5817, late 157, windows closed 2, open windows 7, 0.53s @1792047622592
+  window 2026-01-03T03:00:00: 23 active zones, 6 true pairs; 20x5: 14 candidates, recall 0.6667, lsh 0.788 ms; 25x4: 32 candidates, recall 1.0, lsh 0.862 ms; exact 0.746 ms
+  window 2026-01-03T04:00:00: 14 active zones, 0 true pairs; 20x5: 1 candidates, recall None, lsh 0.367 ms; 25x4: 3 candidates, recall None, lsh 0.389 ms; exact 0.247 ms
+batch 34: 5975 rows, accepted 5819, late 156, windows closed 2, open windows 7, 0.52s @1792047623590
+  window 2026-01-03T05:00:00: 3 active zones, 0 true pairs; 20x5: 0 candidates, recall None, lsh 0.216 ms; 25x4: 0 candidates, recall None, lsh 0.215 ms; exact 0.019 ms
+batch 35: 5960 rows, accepted 5796, late 164, windows closed 1, open windows 7, 0.50s @1792047624562
+  window 2026-01-03T06:00:00: 9 active zones, 0 true pairs; 20x5: 2 candidates, recall None, lsh 0.384 ms; 25x4: 2 candidates, recall None, lsh 0.388 ms; exact 0.096 ms
+batch 36: 5926 rows, accepted 5787, late 139, windows closed 1, open windows 7, 0.48s @1792047625549
+  window 2026-01-03T07:00:00: 24 active zones, 0 true pairs; 20x5: 9 candidates, recall None, lsh 0.679 ms; 25x4: 22 candidates, recall None, lsh 0.734 ms; exact 0.611 ms
+batch 37: 5953 rows, accepted 5844, late 109, windows closed 1, open windows 7, 0.49s @1792047626553
+  window 2026-01-03T08:00:00: 34 active zones, 3 true pairs; 20x5: 33 candidates, recall 0.6667, lsh 0.976 ms; 25x4: 92 candidates, recall 1.0, lsh 1.161 ms; exact 1.444 ms
+batch 38: 5968 rows, accepted 5862, late 106, windows closed 1, open windows 7, 0.48s @1792047627551
+batch 39: 5937 rows, accepted 5845, late 92, windows closed 0, open windows 7, 0.45s @1792047628522
+  window 2026-01-03T09:00:00: 43 active zones, 32 true pairs; 20x5: 81 candidates, recall 0.6875, lsh 1.439 ms; 25x4: 219 candidates, recall 0.9062, lsh 1.901 ms; exact 2.456 ms
+batch 40: 5995 rows, accepted 5907, late 88, windows closed 1, open windows 7, 0.50s @1792047629570
+  window 2026-01-03T10:00:00: 51 active zones, 129 true pairs; 20x5: 203 candidates, recall 0.7519, lsh 3.516 ms; 25x4: 392 candidates, recall 0.9457, lsh 4.643 ms; exact 5.951 ms
+batch 41: 6006 rows, accepted 5921, late 85, windows closed 1, open windows 7, 0.58s @1792047630646
+  window 2026-01-03T11:00:00: 50 active zones, 208 true pairs; 20x5: 322 candidates, recall 0.774, lsh 2.986 ms; 25x4: 597 candidates, recall 0.9663, lsh 4.336 ms; exact 4.178 ms
+batch 42: 5888 rows, accepted 5818, late 70, windows closed 1, open windows 7, 0.55s @1792047631616
+  window 2026-01-03T12:00:00: 52 active zones, 207 true pairs; 20x5: 318 candidates, recall 0.7585, lsh 4.779 ms; 25x4: 601 candidates, recall 0.9517, lsh 6.513 ms; exact 7.189 ms
+batch 43: 5986 rows, accepted 5907, late 79, windows closed 1, open windows 7, 0.50s @1792047632571
+  window 2026-01-03T13:00:00: 52 active zones, 254 true pairs; 20x5: 357 candidates, recall 0.7756, lsh 2.867 ms; 25x4: 609 candidates, recall 0.9449, lsh 3.794 ms; exact 4.253 ms
+batch 44: 5015 rows, accepted 4945, late 70, windows closed 1, open windows 7, 0.41s @1792047633484
+batch 45: 229 rows, accepted 158, late 71, windows closed 0, open windows 7, 0.36s @1792047634424
+batch 46: 221 rows, accepted 146, late 75, windows closed 0, open windows 7, 0.31s @1792047635376
+batch 47: 146 rows, accepted 88, late 58, windows closed 0, open windows 7, 0.44s @1792047636503
+batch 48: 131 rows, accepted 69, late 62, windows closed 0, open windows 7, 0.39s @1792047637464
+batch 49: 107 rows, accepted 44, late 63, windows closed 0, open windows 7, 0.36s @1792047638425
+batch 50: 92 rows, accepted 44, late 48, windows closed 0, open windows 7, 0.41s @1792047639486
+batch 51: 83 rows, accepted 44, late 39, windows closed 0, open windows 7, 0.57s @1792047640645
+batch 52: 77 rows, accepted 47, late 30, windows closed 0, open windows 7, 0.35s @1792047641411
+[Stage 195:>                                                        (0 + 1) / 4]                                                                                batch 53: 67 rows, accepted 43, late 24, windows closed 0, open windows 7, 0.67s @1792047642763
+[Stage 198:==============>                                          (1 + 1) / 4][Stage 198:============================>                            (2 + 1) / 4]                                                                                batch 54: 69 rows, accepted 48, late 21, windows closed 0, open windows 7, 0.99s @1792047644089
+26/10/15 12:30:44 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1133 milliseconds
+batch 55: 48 rows, accepted 32, late 16, windows closed 0, open windows 7, 0.26s @1792047644452
+[Stage 204:==============>                                          (1 + 1) / 4]                                                                                batch 56: 46 rows, accepted 39, late 7, windows closed 0, open windows 7, 0.97s @1792047646030
+26/10/15 12:30:46 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1073 milliseconds
+batch 57: 49 rows, accepted 46, late 3, windows closed 0, open windows 7, 0.29s @1792047646414
+[Stage 210:==============>                                          (1 + 1) / 4]                                                                                batch 58: 46 rows, accepted 46, late 0, windows closed 0, open windows 7, 1.08s @1792047648143
+26/10/15 12:30:48 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1187 milliseconds
+[Stage 213:============================>                            (2 + 1) / 4]                                                                                batch 59: 41 rows, accepted 41, late 0, windows closed 0, open windows 7, 0.88s @1792047649123
+[Stage 216:==============>                                          (1 + 1) / 4]                                                                                batch 60: 24 rows, accepted 24, late 0, windows closed 0, open windows 7, 0.78s @1792047650007
+[Stage 219:==============>                                          (1 + 1) / 4][Stage 219:============================>                            (2 + 1) / 4]                                                                                batch 61: 26 rows, accepted 26, late 0, windows closed 0, open windows 7, 1.33s @1792047651526
+26/10/15 12:30:51 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1467 milliseconds
+[Stage 222:==============>                                          (1 + 1) / 4]                                                                                batch 62: 16 rows, accepted 16, late 0, windows closed 0, open windows 7, 1.19s @1792047652823
+26/10/15 12:30:52 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1294 milliseconds
+[Stage 225:==============>                                          (1 + 1) / 4][Stage 225:============================>                            (2 + 1) / 4][Stage 225:==========================================>              (3 + 1) / 4]                                                                                batch 63: 9 rows, accepted 9, late 0, windows closed 0, open windows 7, 2.09s @1792047655022
+26/10/15 12:30:55 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 2195 milliseconds
+[Stage 228:>                                                        (0 + 1) / 1]                                                                                batch 64: 1 rows, accepted 1, late 0, windows closed 0, open windows 7, 0.59s @1792047655711
+stopping ...
+26/10/15 12:31:22 WARN DAGScheduler: Failed to cancel job group 237c2628-db4b-4b7e-865b-bd68f02e41dd. Cannot find active jobs for it.
+26/10/15 12:31:22 WARN DAGScheduler: Failed to cancel job group 237c2628-db4b-4b7e-865b-bd68f02e41dd. Cannot find active jobs for it.

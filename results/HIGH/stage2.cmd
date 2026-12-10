@@ -1,0 +1,1 @@
+/Users/niischay/Desktop/BDA_Assignment_2/.venv/bin/python /Users/niischay/Desktop/BDA_Assignment_2/stage2_stream_analytics/stage2.py --set run_id=HIGH --set partitions=4 --set consumers=4 --set key_mode=pickup_zone --set producer_rate=10000 --set num_events=300000 --set data_path=/Users/niischay/Downloads/yellow_tripdata_2026-01.parquet --set checkpoint_dir=checkpoints/HIGH

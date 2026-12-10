@@ -1,0 +1,191 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/10/15 17:29:49 WARN Utils: Your hostname, Niischays-MacBook-Air.local, resolves to a loopback address: 127.0.0.1; using 192.168.44.134 instead (on interface en0)
+26/10/15 17:29:49 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+:: loading settings :: url = jar:file:/Users/niischay/Desktop/BDA_Assignment_2/.venv/lib/python3.14/site-packages/pyspark/jars/ivy-2.5.3.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /Users/niischay/.ivy2.5.2/cache
+The jars for the packages stored in: /Users/niischay/.ivy2.5.2/jars
+org.apache.spark#spark-sql-kafka-0-10_2.13 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-8f19e95c-cf22-482b-b59f-27b97a11ea74;1.0
+	confs: [default]
+	found org.apache.spark#spark-sql-kafka-0-10_2.13;4.2.0 in spark-list
+	found org.apache.spark#spark-token-provider-kafka-0-10_2.13;4.2.0 in spark-list
+	found org.apache.kafka#kafka-clients;3.9.2 in central
+	found at.yawk.lz4#lz4-java;1.11.0 in spark-list
+	found org.xerial.snappy#snappy-java;1.1.10.8 in central
+	found org.slf4j#slf4j-api;2.0.17 in central
+	found org.apache.hadoop#hadoop-client-runtime;3.5.0 in central
+	found org.apache.hadoop#hadoop-client-api;3.5.0 in spark-list
+	found com.google.code.findbugs#jsr305;3.0.0 in spark-list
+	found org.scala-lang.modules#scala-parallel-collections_2.13;1.2.0 in central
+	found org.apache.commons#commons-pool2;2.13.1 in spark-list
+:: resolution report :: resolve 683ms :: artifacts dl 9ms
+	:: modules in use:
+	at.yawk.lz4#lz4-java;1.11.0 from spark-list in [default]
+	com.google.code.findbugs#jsr305;3.0.0 from spark-list in [default]
+	org.apache.commons#commons-pool2;2.13.1 from spark-list in [default]
+	org.apache.hadoop#hadoop-client-api;3.5.0 from spark-list in [default]
+	org.apache.hadoop#hadoop-client-runtime;3.5.0 from central in [default]
+	org.apache.kafka#kafka-clients;3.9.2 from central in [default]
+	org.apache.spark#spark-sql-kafka-0-10_2.13;4.2.0 from spark-list in [default]
+	org.apache.spark#spark-token-provider-kafka-0-10_2.13;4.2.0 from spark-list in [default]
+	org.scala-lang.modules#scala-parallel-collections_2.13;1.2.0 from central in [default]
+	org.slf4j#slf4j-api;2.0.17 from central in [default]
+	org.xerial.snappy#snappy-java;1.1.10.8 from central in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   11  |   0   |   0   |   0   ||   11  |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-8f19e95c-cf22-482b-b59f-27b97a11ea74
+	confs: [default]
+	0 artifacts copied, 11 already retrieved (0kB/17ms)
+26/10/15 17:29:51 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+/Users/niischay/Desktop/BDA_Assignment_2/.venv/lib/python3.14/site-packages/pyspark/testing/utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+26/10/15 17:29:56 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+stage2 running: taxi.clean -> taxi.metrics, local[4], lateness 21600s, window 60 min, report every 5s, state /Users/niischay/Desktop/BDA_Assignment_2/checkpoints/K1/stage2_state.pkl
+batch 0: 0 rows, accepted 0, late 0, windows closed 0, reports 0, open windows 0, 0.76s @1792065599001
+26/10/15 17:29:59 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 2012 milliseconds
+[Stage 0:>                                                          (0 + 1) / 1]                                                                                idle periodic report K1-periodic-000001
+[Stage 1:>                                                          (0 + 4) / 4]                                                                                batch 1: 4478 rows, accepted 4478, late 0, windows closed 0, reports 1, open windows 2, 2.44s @1792065613564
+26/10/15 17:30:13 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 2716 milliseconds
+[Stage 6:>                                                          (0 + 4) / 4]                                                                                batch 2: 18248 rows, accepted 18248, late 0, windows closed 0, reports 0, open windows 4, 2.15s @1792065616070
+26/10/15 17:30:16 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 2490 milliseconds
+batch 3: 16569 rows, accepted 16569, late 0, windows closed 1, reports 1, open windows 7, 1.47s @1792065617981
+26/10/15 17:30:18 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 2101 milliseconds
+batch 4: 15182 rows, accepted 15182, late 0, windows closed 5, reports 6, open windows 7, 1.15s @1792065619666
+26/10/15 17:30:19 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1523 milliseconds
+  late_dropped 128 events in batch 5, e.g. {'event_id': '2026-01-row-02652137', 'event_time': '2026-01-01T03:46:40', 'window_start': '2026-01-01T03:00:00', 'watermark': '2026-01-01T05:59:15', 'batch_id': 5}
+batch 5: 11907 rows, accepted 11779, late 128, windows closed 3, reports 3, open windows 7, 1.15s @1792065621107
+26/10/15 17:30:21 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1445 milliseconds
+  late_dropped 92 events in batch 6, e.g. {'event_id': '2026-01-row-00011586', 'event_time': '2026-01-01T02:28:54', 'window_start': '2026-01-01T02:00:00', 'watermark': '2026-01-01T08:15:24', 'batch_id': 6}
+batch 6: 10435 rows, accepted 10343, late 92, windows closed 2, reports 2, open windows 7, 1.02s @1792065622430
+26/10/15 17:30:22 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1240 milliseconds
+  late_dropped 65 events in batch 7, e.g. {'event_id': '2026-01-row-02640195', 'event_time': '2026-01-01T00:34:31', 'window_start': '2026-01-01T00:00:00', 'watermark': '2026-01-01T10:00:55', 'batch_id': 7}
+batch 7: 9619 rows, accepted 9554, late 65, windows closed 1, reports 1, open windows 7, 0.83s @1792065623512
+26/10/15 17:30:23 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1132 milliseconds
+  late_dropped 66 events in batch 8, e.g. {'event_id': '2026-01-row-00015940', 'event_time': '2026-01-01T03:27:52', 'window_start': '2026-01-01T03:00:00', 'watermark': '2026-01-01T11:42:13', 'batch_id': 8}
+batch 8: 7246 rows, accepted 7180, late 66, windows closed 2, reports 2, open windows 7, 0.69s @1792065624471
+  late_dropped 83 events in batch 9, e.g. {'event_id': '2026-01-row-00014542', 'event_time': '2026-01-01T03:06:28', 'window_start': '2026-01-01T03:00:00', 'watermark': '2026-01-01T13:02:00', 'batch_id': 9}
+batch 9: 7017 rows, accepted 6934, late 83, windows closed 1, reports 2, open windows 7, 0.77s @1792065625474
+26/10/15 17:30:25 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1009 milliseconds
+  late_dropped 79 events in batch 10, e.g. {'event_id': '2026-01-row-02652389', 'event_time': '2026-01-01T03:37:31', 'window_start': '2026-01-01T03:00:00', 'watermark': '2026-01-01T14:34:16', 'batch_id': 10}
+batch 10: 6469 rows, accepted 6390, late 79, windows closed 2, reports 2, open windows 7, 0.72s @1792065626394
+  late_dropped 77 events in batch 11, e.g. {'event_id': '2026-01-row-02640829', 'event_time': '2026-01-01T00:26:15', 'window_start': '2026-01-01T00:00:00', 'watermark': '2026-01-01T16:09:25', 'batch_id': 11}
+batch 11: 5682 rows, accepted 5605, late 77, windows closed 2, reports 2, open windows 7, 0.66s @1792065627269
+  late_dropped 105 events in batch 12, e.g. {'event_id': '2026-01-row-00011544', 'event_time': '2026-01-01T02:33:43', 'window_start': '2026-01-01T02:00:00', 'watermark': '2026-01-01T18:07:03', 'batch_id': 12}
+batch 12: 5463 rows, accepted 5358, late 105, windows closed 6, reports 6, open windows 7, 0.58s @1792065628123
+  late_dropped 160 events in batch 13, e.g. {'event_id': '2026-01-row-02678997', 'event_time': '2026-01-01T19:48:00', 'window_start': '2026-01-01T19:00:00', 'watermark': '2026-01-02T00:02:18', 'batch_id': 13}
+batch 13: 5008 rows, accepted 4848, late 160, windows closed 2, reports 2, open windows 7, 0.64s @1792065628956
+  late_dropped 192 events in batch 14, e.g. {'event_id': '2026-01-row-00057861', 'event_time': '2026-01-01T20:53:59', 'window_start': '2026-01-01T20:00:00', 'watermark': '2026-01-02T02:34:11', 'batch_id': 14}
+batch 14: 5475 rows, accepted 5283, late 192, windows closed 2, reports 2, open windows 7, 0.83s @1792065629895
+  late_dropped 163 events in batch 15, e.g. {'event_id': '2026-01-row-00063437', 'event_time': '2026-01-01T22:16:57', 'window_start': '2026-01-01T22:00:00', 'watermark': '2026-01-02T04:06:04', 'batch_id': 15}
+batch 15: 5808 rows, accepted 5645, late 163, windows closed 1, reports 2, open windows 7, 1.02s @1792065631085
+26/10/15 17:30:31 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1172 milliseconds
+[Stage 75:>                                                         (0 + 4) / 4]                                                                                  late_dropped 165 events in batch 16, e.g. {'event_id': '2026-01-row-02671888', 'event_time': '2026-01-01T15:49:09', 'window_start': '2026-01-01T15:00:00', 'watermark': '2026-01-02T05:19:11', 'batch_id': 16}
+batch 16: 6019 rows, accepted 5854, late 165, windows closed 1, reports 1, open windows 7, 1.47s @1792065632842
+26/10/15 17:30:32 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1759 milliseconds
+  late_dropped 108 events in batch 17, e.g. {'event_id': '2026-01-row-02686029', 'event_time': '2026-01-02T02:11:16', 'window_start': '2026-01-02T02:00:00', 'watermark': '2026-01-02T06:22:58', 'batch_id': 17}
+batch 17: 5973 rows, accepted 5865, late 108, windows closed 1, reports 1, open windows 7, 1.00s @1792065634178
+26/10/15 17:30:34 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1311 milliseconds
+  late_dropped 143 events in batch 18, e.g. {'event_id': '2026-01-row-02677079', 'event_time': '2026-01-01T18:57:15', 'window_start': '2026-01-01T18:00:00', 'watermark': '2026-01-02T07:21:06', 'batch_id': 18}
+batch 18: 9638 rows, accepted 9495, late 143, windows closed 1, reports 1, open windows 7, 0.82s @1792065635240
+26/10/15 17:30:35 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1072 milliseconds
+  late_dropped 98 events in batch 19, e.g. {'event_id': '2026-01-row-02660542', 'event_time': '2026-01-01T08:04:18', 'window_start': '2026-01-01T08:00:00', 'watermark': '2026-01-02T08:49:03', 'batch_id': 19}
+batch 19: 8468 rows, accepted 8370, late 98, windows closed 2, reports 3, open windows 7, 0.77s @1792065636312
+26/10/15 17:30:36 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1065 milliseconds
+  late_dropped 84 events in batch 20, e.g. {'event_id': '2026-01-row-02689162', 'event_time': '2026-01-02T08:24:54', 'window_start': '2026-01-02T08:00:00', 'watermark': '2026-01-02T10:01:37', 'batch_id': 20}
+batch 20: 6659 rows, accepted 6575, late 84, windows closed 0, reports 0, open windows 7, 0.48s @1792065637025
+  late_dropped 76 events in batch 21, e.g. {'event_id': '2026-01-row-00062524', 'event_time': '2026-01-01T21:56:52', 'window_start': '2026-01-01T21:00:00', 'watermark': '2026-01-02T10:59:52', 'batch_id': 21}
+batch 21: 6293 rows, accepted 6217, late 76, windows closed 1, reports 1, open windows 7, 0.65s @1792065637837
+  late_dropped 66 events in batch 22, e.g. {'event_id': '2026-01-row-02688525', 'event_time': '2026-01-02T07:28:17', 'window_start': '2026-01-02T07:00:00', 'watermark': '2026-01-02T11:54:09', 'batch_id': 22}
+batch 22: 4723 rows, accepted 4657, late 66, windows closed 1, reports 1, open windows 7, 0.88s @1792065638952
+26/10/15 17:30:39 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1028 milliseconds
+  late_dropped 75 events in batch 23, e.g. {'event_id': '2026-01-row-02671383', 'event_time': '2026-01-01T15:06:35', 'window_start': '2026-01-01T15:00:00', 'watermark': '2026-01-02T12:35:17', 'batch_id': 23}
+batch 23: 5919 rows, accepted 5844, late 75, windows closed 1, reports 1, open windows 7, 0.73s @1792065639840
+  late_dropped 72 events in batch 24, e.g. {'event_id': '2026-01-row-02680405', 'event_time': '2026-01-01T20:31:26', 'window_start': '2026-01-01T20:00:00', 'watermark': '2026-01-02T13:28:31', 'batch_id': 24}
+batch 24: 5923 rows, accepted 5851, late 72, windows closed 1, reports 1, open windows 7, 0.80s @1792065640858
+  late_dropped 74 events in batch 25, e.g. {'event_id': '2026-01-row-00063996', 'event_time': '2026-01-01T22:29:05', 'window_start': '2026-01-01T22:00:00', 'watermark': '2026-01-02T14:36:46', 'batch_id': 25}
+batch 25: 5970 rows, accepted 5896, late 74, windows closed 1, reports 2, open windows 7, 1.10s @1792065642167
+26/10/15 17:30:42 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1232 milliseconds
+  late_dropped 70 events in batch 26, e.g. {'event_id': '2026-01-row-00061414', 'event_time': '2026-01-01T21:27:40', 'window_start': '2026-01-01T21:00:00', 'watermark': '2026-01-02T15:44:56', 'batch_id': 26}
+batch 26: 5931 rows, accepted 5861, late 70, windows closed 1, reports 1, open windows 7, 0.66s @1792065643043
+[Stage 129:==========================================>              (3 + 1) / 4]                                                                                  late_dropped 95 events in batch 27, e.g. {'event_id': '2026-01-row-00065689', 'event_time': '2026-01-01T23:38:36', 'window_start': '2026-01-01T23:00:00', 'watermark': '2026-01-02T16:47:42', 'batch_id': 27}
+batch 27: 6287 rows, accepted 6192, late 95, windows closed 2, reports 2, open windows 7, 2.36s @1792065645564
+26/10/15 17:30:45 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 2536 milliseconds
+  late_dropped 92 events in batch 28, e.g. {'event_id': '2026-01-row-00076734', 'event_time': '2026-01-02T09:00:43', 'window_start': '2026-01-02T09:00:00', 'watermark': '2026-01-02T18:04:47', 'batch_id': 28}
+batch 28: 5704 rows, accepted 5612, late 92, windows closed 1, reports 2, open windows 7, 1.57s @1792065647327
+26/10/15 17:30:47 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1757 milliseconds
+  late_dropped 184 events in batch 29, e.g. {'event_id': '2026-01-row-02682670', 'event_time': '2026-01-01T22:05:03', 'window_start': '2026-01-01T22:00:00', 'watermark': '2026-01-02T19:41:12', 'batch_id': 29}
+batch 29: 13336 rows, accepted 13152, late 184, windows closed 8, reports 8, open windows 7, 1.22s @1792065648823
+26/10/15 17:30:48 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1518 milliseconds
+  late_dropped 325 events in batch 30, e.g. {'event_id': '2026-01-row-02710539', 'event_time': '2026-01-03T01:32:44', 'window_start': '2026-01-03T01:00:00', 'watermark': '2026-01-03T03:40:17', 'batch_id': 30}
+batch 30: 12181 rows, accepted 11856, late 325, windows closed 3, reports 3, open windows 7, 0.61s @1792065649680
+  late_dropped 157 events in batch 31, e.g. {'event_id': '2026-01-row-00143440', 'event_time': '2026-01-03T00:49:48', 'window_start': '2026-01-03T00:00:00', 'watermark': '2026-01-03T06:12:10', 'batch_id': 31}
+batch 31: 7077 rows, accepted 6920, late 157, windows closed 1, reports 1, open windows 7, 0.47s @1792065650435
+  late_dropped 109 events in batch 32, e.g. {'event_id': '2026-01-row-00098666', 'event_time': '2026-01-02T14:08:52', 'window_start': '2026-01-02T14:00:00', 'watermark': '2026-01-03T07:21:16', 'batch_id': 32}
+batch 32: 6054 rows, accepted 5945, late 109, windows closed 1, reports 1, open windows 7, 0.44s @1792065651125
+  late_dropped 78 events in batch 33, e.g. {'event_id': '2026-01-row-02710202', 'event_time': '2026-01-03T01:22:25', 'window_start': '2026-01-03T01:00:00', 'watermark': '2026-01-03T08:17:03', 'batch_id': 33}
+batch 33: 4945 rows, accepted 4867, late 78, windows closed 1, reports 1, open windows 7, 0.42s @1792065651814
+  late_dropped 65 events in batch 34, e.g. {'event_id': '2026-01-row-00091644', 'event_time': '2026-01-02T13:37:47', 'window_start': '2026-01-02T13:00:00', 'watermark': '2026-01-03T09:02:04', 'batch_id': 34}
+batch 34: 4177 rows, accepted 4112, late 65, windows closed 0, reports 1, open windows 7, 0.61s @1792065652674
+  late_dropped 93 events in batch 35, e.g. {'event_id': '2026-01-row-02707228', 'event_time': '2026-01-02T23:11:19', 'window_start': '2026-01-02T23:00:00', 'watermark': '2026-01-03T09:40:05', 'batch_id': 35}
+batch 35: 5869 rows, accepted 5776, late 93, windows closed 1, reports 1, open windows 7, 0.65s @1792065653707
+  late_dropped 77 events in batch 36, e.g. {'event_id': '2026-01-row-00147884', 'event_time': '2026-01-03T02:24:57', 'window_start': '2026-01-03T02:00:00', 'watermark': '2026-01-03T10:28:55', 'batch_id': 36}
+batch 36: 5942 rows, accepted 5865, late 77, windows closed 1, reports 1, open windows 7, 0.55s @1792065654618
+  late_dropped 78 events in batch 37, e.g. {'event_id': '2026-01-row-00148284', 'event_time': '2026-01-03T03:37:44', 'window_start': '2026-01-03T03:00:00', 'watermark': '2026-01-03T11:18:41', 'batch_id': 37}
+batch 37: 5930 rows, accepted 5852, late 78, windows closed 1, reports 1, open windows 7, 0.53s @1792065655592
+  late_dropped 84 events in batch 38, e.g. {'event_id': '2026-01-row-00140864', 'event_time': '2026-01-02T23:37:32', 'window_start': '2026-01-02T23:00:00', 'watermark': '2026-01-03T12:10:20', 'batch_id': 38}
+batch 38: 5971 rows, accepted 5887, late 84, windows closed 0, reports 0, open windows 7, 0.57s @1792065656632
+  late_dropped 56 events in batch 39, e.g. {'event_id': '2026-01-row-00116481', 'event_time': '2026-01-02T17:41:16', 'window_start': '2026-01-02T17:00:00', 'watermark': '2026-01-03T12:58:58', 'batch_id': 39}
+batch 39: 5935 rows, accepted 5879, late 56, windows closed 1, reports 1, open windows 7, 0.49s @1792065657559
+  late_dropped 69 events in batch 40, e.g. {'event_id': '2026-01-row-00143243', 'event_time': '2026-01-03T00:31:09', 'window_start': '2026-01-03T00:00:00', 'watermark': '2026-01-03T13:52:15', 'batch_id': 40}
+batch 40: 1512 rows, accepted 1443, late 69, windows closed 1, reports 2, open windows 7, 0.35s @1792065658418
+  late_dropped 74 events in batch 41, e.g. {'event_id': '2026-01-row-00168117', 'event_time': '2026-01-03T13:11:02', 'window_start': '2026-01-03T13:00:00', 'watermark': '2026-01-03T14:05:24', 'batch_id': 41}
+batch 41: 222 rows, accepted 148, late 74, windows closed 0, reports 0, open windows 7, 0.30s @1792065659368
+  late_dropped 65 events in batch 42, e.g. {'event_id': '2026-01-row-00148603', 'event_time': '2026-01-03T03:07:59', 'window_start': '2026-01-03T03:00:00', 'watermark': '2026-01-03T14:05:24', 'batch_id': 42}
+batch 42: 195 rows, accepted 130, late 65, windows closed 0, reports 0, open windows 7, 0.30s @1792065660369
+  late_dropped 64 events in batch 43, e.g. {'event_id': '2026-01-row-00134702', 'event_time': '2026-01-02T21:48:18', 'window_start': '2026-01-02T21:00:00', 'watermark': '2026-01-03T14:05:24', 'batch_id': 43}
+batch 43: 140 rows, accepted 76, late 64, windows closed 0, reports 0, open windows 7, 0.39s @1792065661455
+  late_dropped 54 events in batch 44, e.g. {'event_id': '2026-01-row-02712774', 'event_time': '2026-01-03T03:22:30', 'window_start': '2026-01-03T03:00:00', 'watermark': '2026-01-03T14:05:24', 'batch_id': 44}
+batch 44: 116 rows, accepted 62, late 54, windows closed 0, reports 0, open windows 7, 0.30s @1792065662362
+  late_dropped 55 events in batch 45, e.g. {'event_id': '2026-01-row-02709230', 'event_time': '2026-01-03T00:11:47', 'window_start': '2026-01-03T00:00:00', 'watermark': '2026-01-03T14:05:24', 'batch_id': 45}
+batch 45: 93 rows, accepted 38, late 55, windows closed 0, reports 1, open windows 7, 0.53s @1792065663598
+  late_dropped 51 events in batch 46, e.g. {'event_id': '2026-01-row-00153619', 'event_time': '2026-01-03T09:00:58', 'window_start': '2026-01-03T09:00:00', 'watermark': '2026-01-03T14:05:24', 'batch_id': 46}
+batch 46: 90 rows, accepted 39, late 51, windows closed 0, reports 0, open windows 7, 0.38s @1792065664442
+  late_dropped 26 events in batch 47, e.g. {'event_id': '2026-01-row-00169900', 'event_time': '2026-01-03T13:57:54', 'window_start': '2026-01-03T13:00:00', 'watermark': '2026-01-03T14:05:24', 'batch_id': 47}
+batch 47: 66 rows, accepted 40, late 26, windows closed 0, reports 0, open windows 7, 0.43s @1792065665497
+  late_dropped 24 events in batch 48, e.g. {'event_id': '2026-01-row-02719803', 'event_time': '2026-01-03T12:12:02', 'window_start': '2026-01-03T12:00:00', 'watermark': '2026-01-03T14:05:24', 'batch_id': 48}
+batch 48: 69 rows, accepted 45, late 24, windows closed 0, reports 0, open windows 7, 0.28s @1792065666348
+  late_dropped 22 events in batch 49, e.g. {'event_id': '2026-01-row-00164083', 'event_time': '2026-01-03T12:41:10', 'window_start': '2026-01-03T12:00:00', 'watermark': '2026-01-03T14:05:24', 'batch_id': 49}
+batch 49: 70 rows, accepted 48, late 22, windows closed 0, reports 0, open windows 7, 0.34s @1792065667398
+[Stage 236:============================>                            (2 + 2) / 4]                                                                                  late_dropped 14 events in batch 50, e.g. {'event_id': '2026-01-row-00160861', 'event_time': '2026-01-03T11:57:13', 'window_start': '2026-01-03T11:00:00', 'watermark': '2026-01-03T14:05:24', 'batch_id': 50}
+batch 50: 64 rows, accepted 50, late 14, windows closed 0, reports 1, open windows 7, 1.07s @1792065669130
+26/10/15 17:31:09 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1171 milliseconds
+  late_dropped 12 events in batch 51, e.g. {'event_id': '2026-01-row-00172628', 'event_time': '2026-01-03T13:12:57', 'window_start': '2026-01-03T13:00:00', 'watermark': '2026-01-03T14:05:24', 'batch_id': 51}
+batch 51: 48 rows, accepted 36, late 12, windows closed 0, reports 0, open windows 7, 0.17s @1792065669391
+  late_dropped 4 events in batch 52, e.g. {'event_id': '2026-01-row-00168809', 'event_time': '2026-01-03T13:40:04', 'window_start': '2026-01-03T13:00:00', 'watermark': '2026-01-03T14:05:24', 'batch_id': 52}
+batch 52: 55 rows, accepted 51, late 4, windows closed 0, reports 0, open windows 7, 0.89s @1792065670961
+26/10/15 17:31:11 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1004 milliseconds
+  late_dropped 1 events in batch 53, e.g. {'event_id': '2026-01-row-00168321', 'event_time': '2026-01-03T13:53:22', 'window_start': '2026-01-03T13:00:00', 'watermark': '2026-01-03T14:05:24', 'batch_id': 53}
+batch 53: 38 rows, accepted 37, late 1, windows closed 0, reports 0, open windows 7, 0.70s @1792065671758
+batch 54: 49 rows, accepted 49, late 0, windows closed 0, reports 0, open windows 7, 0.64s @1792065672699
+batch 55: 25 rows, accepted 25, late 0, windows closed 0, reports 0, open windows 7, 0.96s @1792065674023
+26/10/15 17:31:14 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1065 milliseconds
+batch 56: 16 rows, accepted 16, late 0, windows closed 0, reports 1, open windows 7, 0.96s @1792065675078
+26/10/15 17:31:15 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1062 milliseconds
+batch 57: 16 rows, accepted 16, late 0, windows closed 0, reports 0, open windows 7, 0.56s @1792065675817
+[Stage 269:============================>                            (2 + 2) / 4]                                                                                batch 58: 19 rows, accepted 19, late 0, windows closed 0, reports 0, open windows 7, 1.22s @1792065677288
+26/10/15 17:31:17 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1340 milliseconds
+batch 59: 3 rows, accepted 3, late 0, windows closed 0, reports 0, open windows 7, 1.10s @1792065678505
+26/10/15 17:31:18 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1208 milliseconds
+batch 60: 1 rows, accepted 1, late 0, windows closed 0, reports 1, open windows 7, 1.15s @1792065681211
+26/10/15 17:31:21 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1251 milliseconds
+stopping ...
+26/10/15 17:31:48 WARN DAGScheduler: Failed to cancel job group c3cf9f0e-2c06-45dd-bf5a-ef22de514037. Cannot find active jobs for it.
+26/10/15 17:31:48 WARN DAGScheduler: Failed to cancel job group c3cf9f0e-2c06-45dd-bf5a-ef22de514037. Cannot find active jobs for it.

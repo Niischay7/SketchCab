@@ -1,0 +1,43 @@
+{
+  "run_id": "restart",
+  "topic": "taxi.clean",
+  "partitions": 4,
+  "records_read": 99651,
+  "records_evaluated": 99651,
+  "replayed_copies_ignored": 0,
+  "records_not_in_truth": 0,
+  "truth_rows": 101982,
+  "truth_rows_missing_from_clean": 2331,
+  "m": 1917012,
+  "k": 7,
+  "n_inserted": 97714,
+  "bloom_memory_bytes": 239627,
+  "bloom_n_expected": 200000,
+  "target_fp_rate": 0.01,
+  "theoretical_fp_rate": 0.00021916222861231236,
+  "expected_fp_rate_over_run": 3.1471003335456075e-05,
+  "by_arrival_order": {
+    "TP": 1937,
+    "FP": 0,
+    "TN": 97714,
+    "FN": 0,
+    "new_events": 97714,
+    "real_duplicates": 1937,
+    "fp_rate": 0.0,
+    "fn_rate": 0.0
+  },
+  "by_send_order": {
+    "TP": 1937,
+    "FP": 0,
+    "TN": 97714,
+    "FN": 0,
+    "new_events": 97714,
+    "real_duplicates": 1937,
+    "fp_rate": 0.0,
+    "fn_rate": 0.0
+  },
+  "order_disagreements": 0,
+  "truth_flag_mismatches": 0,
+  "false_positive_examples": [],
+  "false_positive_examples_total": 0
+}

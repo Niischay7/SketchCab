@@ -1,0 +1,17 @@
+loaded 300000 events (3724889 rows read, 3724888 clean); topic taxi.raw has 4 partitions; key=pickup_zone; rate=6000/s; duplicates 2%, delayed 2% (1-20s); run_id=MEDIUM
+t=   5.0s  originals 30059/300000  sent=29769 (dup 269, delayed 42)  pending=863  delivered=29665  current=5954/s
+t=  10.0s  originals 60009/300000  sent=59948 (dup 856, delayed 246)  pending=1228  delivered=59867  current=6036/s
+t=  15.0s  originals 90016/300000  sent=90300 (dup 1436, delayed 587)  pending=1498  delivered=90204  current=6070/s
+t=  20.0s  originals 120055/300000  sent=120849 (dup 2023, delayed 1116)  pending=1564  delivered=120771  current=6110/s
+t=  25.0s  originals 150015/300000  sent=151411 (dup 2622, delayed 1702)  pending=1592  delivered=151330  current=6112/s
+t=  30.0s  originals 180056/300000  sent=182109 (dup 3292, delayed 2268)  pending=1583  delivered=182027  current=6140/s
+t=  35.0s  originals 210026/300000  sent=212640 (dup 3904, delayed 2833)  pending=1599  delivered=212562  current=6106/s
+t=  40.0s  originals 240037/300000  sent=243258 (dup 4492, delayed 3428)  pending=1584  delivered=243177  current=6124/s
+t=  45.0s  originals 270010/300000  sent=273847 (dup 5086, delayed 4027)  pending=1597  delivered=273769  current=6118/s
+t=  50.0s  originals 300000/300000  sent=304445 (dup 5697, delayed 4624)  pending=1574  delivered=304411  current=6120/s
+t=  55.0s  originals 300000/300000  sent=305299 (dup 6021, delayed 5154)  pending=729  delivered=305297  current=171/s
+t=  60.0s  originals 300000/300000  sent=305716 (dup 6035, delayed 5557)  pending=325  delivered=305714  current=83/s
+t=  65.0s  originals 300000/300000  sent=305966 (dup 6045, delayed 5797)  pending=80  delivered=305964  current=50/s
+t=  70.0s  originals 300000/300000  sent=306047 (dup 6047, delayed 5876)  pending=1  delivered=306047  current=16/s
+done: 306048 messages (6048 duplicates, 5876 delayed); main phase 50.01s = 6087.6 messages/s (requested 6000/s); drain 21.7s; skew 0.282; delivered 306048, failed 0
+wrote /Users/niischay/Desktop/BDA_Assignment_2/results/MEDIUM/producer_stats.json and producer_truth.csv

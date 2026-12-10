@@ -1,0 +1,284 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/10/15 17:34:08 WARN Utils: Your hostname, Niischays-MacBook-Air.local, resolves to a loopback address: 127.0.0.1; using 192.168.44.134 instead (on interface en0)
+26/10/15 17:34:08 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+:: loading settings :: url = jar:file:/Users/niischay/Desktop/BDA_Assignment_2/.venv/lib/python3.14/site-packages/pyspark/jars/ivy-2.5.3.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /Users/niischay/.ivy2.5.2/cache
+The jars for the packages stored in: /Users/niischay/.ivy2.5.2/jars
+org.apache.spark#spark-sql-kafka-0-10_2.13 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-4b1c84c6-4936-4e97-b4a0-8a624701fa09;1.0
+	confs: [default]
+	found org.apache.spark#spark-sql-kafka-0-10_2.13;4.2.0 in spark-list
+	found org.apache.spark#spark-token-provider-kafka-0-10_2.13;4.2.0 in spark-list
+	found org.apache.kafka#kafka-clients;3.9.2 in central
+	found at.yawk.lz4#lz4-java;1.11.0 in spark-list
+	found org.xerial.snappy#snappy-java;1.1.10.8 in central
+	found org.slf4j#slf4j-api;2.0.17 in central
+	found org.apache.hadoop#hadoop-client-runtime;3.5.0 in central
+	found org.apache.hadoop#hadoop-client-api;3.5.0 in spark-list
+	found com.google.code.findbugs#jsr305;3.0.0 in spark-list
+	found org.scala-lang.modules#scala-parallel-collections_2.13;1.2.0 in central
+	found org.apache.commons#commons-pool2;2.13.1 in spark-list
+:: resolution report :: resolve 609ms :: artifacts dl 13ms
+	:: modules in use:
+	at.yawk.lz4#lz4-java;1.11.0 from spark-list in [default]
+	com.google.code.findbugs#jsr305;3.0.0 from spark-list in [default]
+	org.apache.commons#commons-pool2;2.13.1 from spark-list in [default]
+	org.apache.hadoop#hadoop-client-api;3.5.0 from spark-list in [default]
+	org.apache.hadoop#hadoop-client-runtime;3.5.0 from central in [default]
+	org.apache.kafka#kafka-clients;3.9.2 from central in [default]
+	org.apache.spark#spark-sql-kafka-0-10_2.13;4.2.0 from spark-list in [default]
+	org.apache.spark#spark-token-provider-kafka-0-10_2.13;4.2.0 from spark-list in [default]
+	org.scala-lang.modules#scala-parallel-collections_2.13;1.2.0 from central in [default]
+	org.slf4j#slf4j-api;2.0.17 from central in [default]
+	org.xerial.snappy#snappy-java;1.1.10.8 from central in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   11  |   0   |   0   |   0   ||   11  |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-4b1c84c6-4936-4e97-b4a0-8a624701fa09
+	confs: [default]
+	0 artifacts copied, 11 already retrieved (0kB/38ms)
+26/10/15 17:34:10 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+/Users/niischay/Desktop/BDA_Assignment_2/.venv/lib/python3.14/site-packages/pyspark/testing/utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+26/10/15 17:34:15 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+stage1 running: taxi.raw -> taxi.clean, local[4], stats /Users/niischay/Desktop/BDA_Assignment_2/results/LOW/stage1_stats.json, checkpoint /Users/niischay/Desktop/BDA_Assignment_2/checkpoints/LOW/stage1
+batch 0: in 0, out 0, rejected 0, marked seen 0, 1.24s (0 ev/s) @1792065858642
+26/10/15 17:34:18 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 2538 milliseconds
+[Stage 0:>                                                          (0 + 4) / 4][Stage 0:==============>                                            (1 + 3) / 4]                                                                                [Stage 8:>                                                          (0 + 1) / 1]                                                                                batch 1: in 975, out 954, rejected 21, marked seen 0, 2.52s (387 ev/s) @1792065868605
+26/10/15 17:34:28 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 2647 milliseconds
+26/10/15 17:34:29 WARN TaskSetManager: [queryId = bd3c5] [batchId = 2] Stage 17 contains a task of very large size (1469 KiB). The maximum recommended task size is 1000 KiB.
+batch 2: in 3927, out 3862, rejected 65, marked seen 21, 1.01s (3878 ev/s) @1792065869719
+26/10/15 17:34:29 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1338 milliseconds
+batch 3: in 2000, out 1957, rejected 43, marked seen 26, 0.93s (2142 ev/s) @1792065871111
+26/10/15 17:34:31 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1300 milliseconds
+batch 4: in 1967, out 1940, rejected 27, marked seen 43, 0.92s (2132 ev/s) @1792065872296
+26/10/15 17:34:32 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1149 milliseconds
+batch 5: in 1738, out 1709, rejected 29, marked seen 33, 0.81s (2159 ev/s) @1792065873354
+26/10/15 17:34:33 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1082 milliseconds
+batch 6: in 1611, out 1580, rejected 31, marked seen 32, 0.61s (2662 ev/s) @1792065874264
+batch 7: in 1335, out 1313, rejected 22, marked seen 33, 0.65s (2047 ev/s) @1792065875135
+batch 8: in 1253, out 1223, rejected 30, marked seen 22, 0.57s (2207 ev/s) @1792065875884
+batch 9: in 1206, out 1182, rejected 24, marked seen 37, 0.58s (2080 ev/s) @1792065876712
+batch 10: in 1519, out 1491, rejected 28, marked seen 26, 0.59s (2554 ev/s) @1792065877659
+batch 11: in 1520, out 1492, rejected 28, marked seen 28, 0.48s (3156 ev/s) @1792065878551
+batch 12: in 1504, out 1474, rejected 30, marked seen 29, 0.41s (3637 ev/s) @1792065879472
+batch 13: in 1515, out 1473, rejected 42, marked seen 30, 0.38s (4024 ev/s) @1792065880435
+batch 14: in 1520, out 1469, rejected 51, marked seen 32, 0.37s (4061 ev/s) @1792065881435
+batch 15: in 1519, out 1498, rejected 21, marked seen 30, 0.33s (4640 ev/s) @1792065882394
+batch 16: in 1516, out 1486, rejected 30, marked seen 33, 0.36s (4253 ev/s) @1792065883425
+batch 17: in 1529, out 1494, rejected 35, marked seen 16, 0.30s (5093 ev/s) @1792065884374
+batch 18: in 1534, out 1510, rejected 24, marked seen 27, 0.31s (4979 ev/s) @1792065885387
+batch 19: in 1530, out 1498, rejected 32, marked seen 31, 0.29s (5306 ev/s) @1792065886352
+batch 20: in 1526, out 1490, rejected 36, marked seen 25, 0.27s (5554 ev/s) @1792065887343
+batch 21: in 1530, out 1505, rejected 25, marked seen 30, 0.28s (5413 ev/s) @1792065888346
+batch 22: in 1561, out 1531, rejected 30, marked seen 36, 0.28s (5550 ev/s) @1792065889351
+batch 23: in 1519, out 1490, rejected 29, marked seen 35, 0.25s (6122 ev/s) @1792065890319
+batch 24: in 1541, out 1505, rejected 36, marked seen 43, 0.36s (4329 ev/s) @1792065891417
+batch 25: in 1529, out 1497, rejected 32, marked seen 31, 0.27s (5671 ev/s) @1792065892342
+batch 26: in 1532, out 1506, rejected 26, marked seen 27, 0.26s (5938 ev/s) @1792065893328
+batch 27: in 1518, out 1492, rejected 26, marked seen 26, 0.27s (5668 ev/s) @1792065894338
+batch 28: in 1528, out 1504, rejected 24, marked seen 34, 0.28s (5409 ev/s) @1792065895343
+batch 29: in 1535, out 1507, rejected 28, marked seen 27, 0.29s (5267 ev/s) @1792065896356
+batch 30: in 1529, out 1502, rejected 27, marked seen 27, 0.26s (5840 ev/s) @1792065897328
+batch 31: in 1524, out 1493, rejected 31, marked seen 33, 0.25s (6048 ev/s) @1792065898313
+batch 32: in 1537, out 1502, rejected 35, marked seen 29, 0.26s (5941 ev/s) @1792065899329
+batch 33: in 1543, out 1501, rejected 42, marked seen 36, 0.27s (5739 ev/s) @1792065900353
+batch 34: in 1529, out 1502, rejected 27, marked seen 23, 0.28s (5447 ev/s) @1792065901358
+batch 35: in 1518, out 1486, rejected 32, marked seen 27, 0.27s (5543 ev/s) @1792065902341
+batch 36: in 1536, out 1504, rejected 32, marked seen 33, 0.47s (3303 ev/s) @1792065903554
+batch 37: in 1510, out 1465, rejected 45, marked seen 27, 0.70s (2148 ev/s) @1792065904762
+batch 38: in 1529, out 1483, rejected 46, marked seen 23, 0.43s (3552 ev/s) @1792065905542
+batch 39: in 1533, out 1492, rejected 41, marked seen 27, 0.37s (4123 ev/s) @1792065906438
+batch 40: in 1524, out 1489, rejected 35, marked seen 23, 0.36s (4181 ev/s) @1792065907458
+batch 41: in 1525, out 1493, rejected 32, marked seen 28, 0.42s (3617 ev/s) @1792065908484
+batch 42: in 1522, out 1488, rejected 34, marked seen 25, 0.29s (5172 ev/s) @1792065909363
+batch 43: in 1533, out 1493, rejected 40, marked seen 25, 0.28s (5427 ev/s) @1792065910354
+batch 44: in 1535, out 1490, rejected 45, marked seen 27, 0.26s (5908 ev/s) @1792065911343
+batch 45: in 1607, out 1561, rejected 46, marked seen 39, 0.90s (1780 ev/s) @1792065913155
+26/10/15 17:35:13 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1337 milliseconds
+batch 46: in 1972, out 1929, rejected 43, marked seen 35, 1.63s (1211 ev/s) @1792065915391
+26/10/15 17:35:15 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 2152 milliseconds
+26/10/15 17:35:16 WARN TaskSetManager: [queryId = bd3c5] [batchId = 47] Stage 422 contains a task of very large size (1221 KiB). The maximum recommended task size is 1000 KiB.
+batch 47: in 3302, out 3206, rejected 96, marked seen 67, 0.74s (4452 ev/s) @1792065916358
+batch 48: in 1451, out 1412, rejected 39, marked seen 27, 0.55s (2629 ev/s) @1792065917081
+batch 49: in 1142, out 1111, rejected 31, marked seen 27, 1.28s (894 ev/s) @1792065918592
+26/10/15 17:35:18 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1660 milliseconds
+batch 50: in 2572, out 2499, rejected 73, marked seen 44, 1.11s (2307 ev/s) @1792065920105
+26/10/15 17:35:20 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1334 milliseconds
+batch 51: in 2009, out 1953, rejected 56, marked seen 38, 0.70s (2854 ev/s) @1792065921026
+batch 52: in 1467, out 1435, rejected 32, marked seen 27, 0.89s (1657 ev/s) @1792065922176
+26/10/15 17:35:22 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1111 milliseconds
+batch 53: in 1705, out 1660, rejected 45, marked seen 42, 0.43s (3942 ev/s) @1792065922781
+batch 54: in 1134, out 1101, rejected 33, marked seen 26, 0.37s (3090 ev/s) @1792065923447
+batch 55: in 1554, out 1512, rejected 42, marked seen 21, 0.30s (5182 ev/s) @1792065924412
+batch 56: in 1533, out 1500, rejected 33, marked seen 32, 0.36s (4203 ev/s) @1792065925474
+batch 57: in 1530, out 1493, rejected 37, marked seen 30, 0.33s (4576 ev/s) @1792065926403
+batch 58: in 1533, out 1485, rejected 48, marked seen 31, 0.29s (5226 ev/s) @1792065927362
+batch 59: in 1531, out 1487, rejected 44, marked seen 30, 0.42s (3684 ev/s) @1792065928494
+batch 60: in 1450, out 1408, rejected 42, marked seen 39, 0.46s (3183 ev/s) @1792065929544
+batch 61: in 1596, out 1556, rejected 40, marked seen 25, 0.42s (3823 ev/s) @1792065930509
+batch 62: in 1538, out 1501, rejected 37, marked seen 23, 0.25s (6208 ev/s) @1792065931319
+batch 63: in 1536, out 1498, rejected 38, marked seen 31, 0.25s (6101 ev/s) @1792065932320
+batch 64: in 1525, out 1482, rejected 43, marked seen 30, 0.32s (4733 ev/s) @1792065933392
+batch 65: in 1535, out 1488, rejected 47, marked seen 20, 0.26s (5897 ev/s) @1792065934335
+batch 66: in 1507, out 1465, rejected 42, marked seen 27, 0.27s (5539 ev/s) @1792065935343
+batch 67: in 1524, out 1478, rejected 46, marked seen 21, 0.25s (6203 ev/s) @1792065936325
+batch 68: in 1540, out 1500, rejected 40, marked seen 26, 0.25s (6044 ev/s) @1792065937334
+batch 69: in 1539, out 1510, rejected 29, marked seen 30, 0.26s (5911 ev/s) @1792065938346
+batch 70: in 1512, out 1478, rejected 34, marked seen 30, 0.27s (5634 ev/s) @1792065939335
+batch 71: in 1528, out 1486, rejected 42, marked seen 30, 0.24s (6405 ev/s) @1792065940310
+batch 72: in 1528, out 1500, rejected 28, marked seen 33, 0.25s (6109 ev/s) @1792065941323
+batch 73: in 1519, out 1482, rejected 37, marked seen 30, 0.34s (4533 ev/s) @1792065942394
+batch 74: in 1512, out 1463, rejected 49, marked seen 33, 0.27s (5665 ev/s) @1792065943339
+batch 75: in 1532, out 1502, rejected 30, marked seen 29, 0.30s (5187 ev/s) @1792065944375
+batch 76: in 1525, out 1500, rejected 25, marked seen 25, 0.26s (5933 ev/s) @1792065945331
+batch 77: in 1535, out 1496, rejected 39, marked seen 29, 0.25s (6046 ev/s) @1792065946334
+batch 78: in 1512, out 1485, rejected 27, marked seen 32, 0.24s (6376 ev/s) @1792065947300
+batch 79: in 1549, out 1518, rejected 31, marked seen 32, 0.28s (5626 ev/s) @1792065948349
+batch 80: in 1518, out 1487, rejected 31, marked seen 25, 0.28s (5381 ev/s) @1792065949351
+batch 81: in 1545, out 1513, rejected 32, marked seen 28, 0.30s (5119 ev/s) @1792065950373
+batch 82: in 1536, out 1501, rejected 35, marked seen 30, 0.25s (6034 ev/s) @1792065951329
+batch 83: in 1528, out 1491, rejected 37, marked seen 28, 0.24s (6256 ev/s) @1792065952311
+batch 84: in 1493, out 1454, rejected 39, marked seen 24, 0.23s (6567 ev/s) @1792065953295
+batch 85: in 1565, out 1534, rejected 31, marked seen 29, 0.28s (5626 ev/s) @1792065954363
+batch 86: in 1522, out 1484, rejected 38, marked seen 32, 0.26s (5799 ev/s) @1792065955343
+batch 87: in 1533, out 1494, rejected 39, marked seen 32, 0.24s (6401 ev/s) @1792065956323
+batch 88: in 1521, out 1482, rejected 39, marked seen 37, 0.26s (5878 ev/s) @1792065957335
+batch 89: in 1543, out 1508, rejected 35, marked seen 32, 0.25s (6066 ev/s) @1792065958337
+batch 90: in 1519, out 1487, rejected 32, marked seen 35, 0.25s (5983 ev/s) @1792065959323
+batch 91: in 1540, out 1507, rejected 33, marked seen 38, 0.24s (6346 ev/s) @1792065960338
+batch 92: in 1531, out 1497, rejected 34, marked seen 29, 0.29s (5294 ev/s) @1792065961353
+batch 93: in 1546, out 1512, rejected 34, marked seen 34, 0.23s (6752 ev/s) @1792065962297
+batch 94: in 1528, out 1491, rejected 37, marked seen 38, 0.24s (6334 ev/s) @1792065963312
+batch 95: in 1542, out 1513, rejected 29, marked seen 31, 0.24s (6409 ev/s) @1792065964327
+batch 96: in 1523, out 1493, rejected 30, marked seen 34, 0.25s (6040 ev/s) @1792065965334
+batch 97: in 1539, out 1508, rejected 31, marked seen 40, 0.24s (6402 ev/s) @1792065966316
+batch 98: in 1535, out 1491, rejected 44, marked seen 34, 0.24s (6312 ev/s) @1792065967325
+batch 99: in 1529, out 1494, rejected 35, marked seen 35, 0.26s (5979 ev/s) @1792065968331
+batch 100: in 1536, out 1508, rejected 28, marked seen 38, 0.24s (6341 ev/s) @1792065969311
+batch 101: in 1532, out 1499, rejected 33, marked seen 34, 0.22s (6926 ev/s) @1792065970294
+batch 102: in 1539, out 1498, rejected 41, marked seen 27, 0.24s (6409 ev/s) @1792065971323
+batch 103: in 1528, out 1481, rejected 47, marked seen 35, 0.24s (6375 ev/s) @1792065972318
+batch 104: in 1554, out 1500, rejected 54, marked seen 37, 0.25s (6114 ev/s) @1792065973328
+batch 105: in 1523, out 1483, rejected 40, marked seen 38, 0.24s (6392 ev/s) @1792065974309
+batch 106: in 1539, out 1488, rejected 51, marked seen 56, 0.28s (5410 ev/s) @1792065975358
+batch 107: in 1517, out 1476, rejected 41, marked seen 27, 0.25s (6134 ev/s) @1792065976324
+batch 108: in 1527, out 1490, rejected 37, marked seen 37, 0.27s (5660 ev/s) @1792065977340
+batch 109: in 1549, out 1508, rejected 41, marked seen 36, 0.25s (6234 ev/s) @1792065978325
+batch 110: in 1506, out 1475, rejected 31, marked seen 36, 0.26s (5720 ev/s) @1792065979339
+batch 111: in 1518, out 1466, rejected 52, marked seen 33, 0.23s (6576 ev/s) @1792065980306
+batch 112: in 1540, out 1510, rejected 30, marked seen 38, 0.26s (5905 ev/s) @1792065981334
+batch 113: in 1540, out 1486, rejected 54, marked seen 40, 0.26s (5921 ev/s) @1792065982341
+batch 114: in 1524, out 1489, rejected 35, marked seen 46, 0.23s (6677 ev/s) @1792065983295
+batch 115: in 1537, out 1495, rejected 42, marked seen 41, 0.25s (6124 ev/s) @1792065984339
+batch 116: in 1541, out 1497, rejected 44, marked seen 31, 0.24s (6360 ev/s) @1792065985319
+batch 117: in 1521, out 1483, rejected 38, marked seen 24, 0.26s (5817 ev/s) @1792065986338
+batch 118: in 1518, out 1481, rejected 37, marked seen 37, 0.23s (6699 ev/s) @1792065987331
+batch 119: in 1533, out 1491, rejected 42, marked seen 35, 0.25s (6025 ev/s) @1792065988335
+batch 120: in 1530, out 1483, rejected 47, marked seen 20, 0.23s (6530 ev/s) @1792065989322
+batch 121: in 1515, out 1469, rejected 46, marked seen 29, 0.34s (4447 ev/s) @1792065990406
+batch 122: in 1541, out 1495, rejected 46, marked seen 47, 0.23s (6818 ev/s) @1792065991288
+batch 123: in 1501, out 1450, rejected 51, marked seen 36, 0.27s (5572 ev/s) @1792065992411
+batch 124: in 1535, out 1491, rejected 44, marked seen 45, 0.29s (5293 ev/s) @1792065993365
+batch 125: in 1531, out 1479, rejected 52, marked seen 32, 0.34s (4454 ev/s) @1792065994420
+batch 126: in 1526, out 1480, rejected 46, marked seen 39, 0.27s (5577 ev/s) @1792065995358
+batch 127: in 1522, out 1481, rejected 41, marked seen 51, 0.40s (3799 ev/s) @1792065996471
+batch 128: in 1535, out 1484, rejected 51, marked seen 35, 0.29s (5258 ev/s) @1792065997374
+batch 129: in 1544, out 1499, rejected 45, marked seen 42, 0.33s (4651 ev/s) @1792065998405
+batch 130: in 1535, out 1489, rejected 46, marked seen 42, 0.26s (5989 ev/s) @1792065999327
+batch 131: in 1525, out 1473, rejected 52, marked seen 48, 0.24s (6340 ev/s) @1792066000310
+batch 132: in 1539, out 1489, rejected 50, marked seen 40, 0.25s (6163 ev/s) @1792066001324
+batch 133: in 1546, out 1503, rejected 43, marked seen 43, 0.24s (6390 ev/s) @1792066002311
+batch 134: in 1541, out 1505, rejected 36, marked seen 45, 0.26s (5856 ev/s) @1792066003337
+batch 135: in 1521, out 1481, rejected 40, marked seen 39, 0.30s (5035 ev/s) @1792066004384
+batch 136: in 1533, out 1508, rejected 25, marked seen 47, 0.25s (6204 ev/s) @1792066005312
+batch 137: in 1533, out 1502, rejected 31, marked seen 43, 0.26s (6000 ev/s) @1792066006330
+batch 138: in 1528, out 1494, rejected 34, marked seen 27, 0.29s (5280 ev/s) @1792066007365
+batch 139: in 1537, out 1502, rejected 35, marked seen 35, 0.42s (3633 ev/s) @1792066008492
+batch 140: in 1543, out 1507, rejected 36, marked seen 58, 0.31s (5047 ev/s) @1792066009396
+batch 141: in 1535, out 1497, rejected 38, marked seen 54, 0.30s (5150 ev/s) @1792066010374
+batch 142: in 1520, out 1483, rejected 37, marked seen 39, 0.24s (6206 ev/s) @1792066011311
+batch 143: in 1527, out 1487, rejected 40, marked seen 56, 0.23s (6509 ev/s) @1792066012302
+batch 144: in 1517, out 1473, rejected 44, marked seen 46, 0.25s (6065 ev/s) @1792066013310
+batch 145: in 1535, out 1504, rejected 31, marked seen 47, 0.23s (6651 ev/s) @1792066014293
+batch 146: in 1546, out 1519, rejected 27, marked seen 61, 0.24s (6458 ev/s) @1792066015309
+batch 147: in 1506, out 1475, rejected 31, marked seen 54, 0.25s (5914 ev/s) @1792066016317
+batch 148: in 1519, out 1491, rejected 28, marked seen 52, 0.22s (6873 ev/s) @1792066017288
+batch 149: in 1530, out 1497, rejected 33, marked seen 57, 0.23s (6699 ev/s) @1792066018291
+batch 150: in 1524, out 1483, rejected 41, marked seen 49, 0.34s (4437 ev/s) @1792066019410
+batch 151: in 1501, out 1473, rejected 28, marked seen 50, 0.24s (6247 ev/s) @1792066020303
+batch 152: in 1561, out 1529, rejected 32, marked seen 70, 0.25s (6236 ev/s) @1792066021318
+batch 153: in 1512, out 1474, rejected 38, marked seen 46, 0.26s (5861 ev/s) @1792066022321
+batch 154: in 1525, out 1481, rejected 44, marked seen 49, 0.36s (4246 ev/s) @1792066023424
+batch 155: in 1536, out 1490, rejected 46, marked seen 65, 0.23s (6782 ev/s) @1792066024289
+batch 156: in 1516, out 1467, rejected 49, marked seen 44, 0.23s (6643 ev/s) @1792066025308
+batch 157: in 1525, out 1486, rejected 39, marked seen 53, 0.29s (5227 ev/s) @1792066026358
+batch 158: in 1553, out 1519, rejected 34, marked seen 61, 0.22s (7110 ev/s) @1792066027285
+batch 159: in 1494, out 1444, rejected 50, marked seen 46, 0.22s (6704 ev/s) @1792066028290
+batch 160: in 1544, out 1504, rejected 40, marked seen 66, 0.23s (6799 ev/s) @1792066029289
+batch 161: in 1523, out 1476, rejected 47, marked seen 65, 0.22s (7065 ev/s) @1792066030285
+batch 162: in 1543, out 1505, rejected 38, marked seen 65, 0.26s (5865 ev/s) @1792066031361
+batch 163: in 1541, out 1507, rejected 34, marked seen 60, 0.25s (6230 ev/s) @1792066032319
+batch 164: in 1517, out 1475, rejected 42, marked seen 64, 0.35s (4279 ev/s) @1792066033417
+batch 165: in 1549, out 1506, rejected 43, marked seen 59, 0.23s (6774 ev/s) @1792066034293
+batch 166: in 1518, out 1472, rejected 46, marked seen 69, 0.26s (5940 ev/s) @1792066035342
+batch 167: in 1557, out 1509, rejected 48, marked seen 72, 0.41s (3782 ev/s) @1792066036505
+batch 168: in 1525, out 1481, rejected 44, marked seen 73, 0.30s (5035 ev/s) @1792066037363
+batch 169: in 1531, out 1472, rejected 59, marked seen 74, 0.26s (5969 ev/s) @1792066038315
+batch 170: in 1537, out 1489, rejected 48, marked seen 74, 0.51s (2994 ev/s) @1792066039583
+batch 171: in 1506, out 1461, rejected 45, marked seen 53, 0.30s (4971 ev/s) @1792066040377
+batch 172: in 1518, out 1476, rejected 42, marked seen 74, 0.37s (4108 ev/s) @1792066041448
+batch 173: in 1535, out 1491, rejected 44, marked seen 85, 0.22s (7050 ev/s) @1792066042281
+batch 174: in 1509, out 1466, rejected 43, marked seen 77, 0.23s (6619 ev/s) @1792066043293
+batch 175: in 1543, out 1491, rejected 52, marked seen 77, 0.22s (6996 ev/s) @1792066044279
+batch 176: in 1534, out 1498, rejected 36, marked seen 100, 0.22s (6982 ev/s) @1792066045282
+batch 177: in 1548, out 1508, rejected 40, marked seen 80, 0.23s (6850 ev/s) @1792066046292
+batch 178: in 1530, out 1493, rejected 37, marked seen 79, 0.21s (7187 ev/s) @1792066047278
+batch 179: in 1535, out 1505, rejected 30, marked seen 81, 0.24s (6458 ev/s) @1792066048309
+batch 180: in 1524, out 1470, rejected 54, marked seen 99, 0.21s (7422 ev/s) @1792066049265
+batch 181: in 1527, out 1484, rejected 43, marked seen 80, 0.21s (7373 ev/s) @1792066050270
+batch 182: in 1529, out 1481, rejected 48, marked seen 77, 0.22s (6996 ev/s) @1792066051282
+batch 183: in 1534, out 1478, rejected 56, marked seen 93, 0.22s (7010 ev/s) @1792066052290
+batch 184: in 1518, out 1468, rejected 50, marked seen 86, 0.21s (7213 ev/s) @1792066053276
+batch 185: in 1546, out 1501, rejected 45, marked seen 85, 0.21s (7481 ev/s) @1792066054262
+batch 186: in 1525, out 1494, rejected 31, marked seen 69, 0.21s (7314 ev/s) @1792066055269
+batch 187: in 1530, out 1482, rejected 48, marked seen 90, 0.22s (7052 ev/s) @1792066056278
+batch 188: in 1516, out 1477, rejected 39, marked seen 90, 0.25s (6170 ev/s) @1792066057309
+batch 189: in 1532, out 1487, rejected 45, marked seen 87, 0.25s (6212 ev/s) @1792066058307
+batch 190: in 1525, out 1478, rejected 47, marked seen 105, 0.22s (7004 ev/s) @1792066059272
+batch 191: in 1539, out 1498, rejected 41, marked seen 114, 0.21s (7380 ev/s) @1792066060279
+batch 192: in 1545, out 1506, rejected 39, marked seen 124, 0.23s (6673 ev/s) @1792066061294
+batch 193: in 1515, out 1473, rejected 42, marked seen 78, 0.21s (7353 ev/s) @1792066062270
+batch 194: in 1524, out 1481, rejected 43, marked seen 114, 0.21s (7202 ev/s) @1792066063280
+batch 195: in 1530, out 1485, rejected 45, marked seen 97, 0.22s (6992 ev/s) @1792066064288
+batch 196: in 1513, out 1481, rejected 32, marked seen 101, 0.21s (7301 ev/s) @1792066065273
+batch 197: in 563, out 544, rejected 19, marked seen 65, 0.27s (2051 ev/s) @1792066066337
+batch 198: in 53, out 51, rejected 2, marked seen 29, 0.19s (276 ev/s) @1792066067257
+batch 199: in 51, out 50, rejected 1, marked seen 15, 0.41s (124 ev/s) @1792066068466
+batch 200: in 39, out 39, rejected 0, marked seen 15, 0.31s (126 ev/s) @1792066069367
+batch 201: in 46, out 44, rejected 2, marked seen 9, 0.61s (76 ev/s) @1792066070668
+batch 202: in 12, out 12, rejected 0, marked seen 1, 0.69s (17 ev/s) @1792066071766
+batch 203: in 22, out 20, rejected 2, marked seen 2, 0.27s (81 ev/s) @1792066072331
+batch 204: in 32, out 31, rejected 1, marked seen 2, 0.43s (74 ev/s) @1792066073485
+batch 205: in 26, out 26, rejected 0, marked seen 1, 0.53s (49 ev/s) @1792066074581
+batch 206: in 24, out 22, rejected 2, marked seen 4, 0.66s (36 ev/s) @1792066075724
+batch 207: in 9, out 9, rejected 0, marked seen 0, 0.66s (14 ev/s) @1792066076726
+batch 208: in 9, out 8, rejected 1, marked seen 0, 0.31s (29 ev/s) @1792066077364
+[Stage 1872:==============>                                         (1 + 3) / 4]                                                                                batch 209: in 13, out 11, rejected 2, marked seen 0, 0.67s (20 ev/s) @1792066078718
+[Stage 1881:==========================================>             (3 + 1) / 4]                                                                                batch 210: in 6, out 6, rejected 0, marked seen 0, 0.66s (9 ev/s) @1792066079718
+batch 211: in 13, out 12, rejected 1, marked seen 1, 0.67s (19 ev/s) @1792066080738
+[Stage 1899:============================>                           (2 + 2) / 4]                                                                                batch 212: in 17, out 16, rejected 1, marked seen 3, 0.66s (26 ev/s) @1792066081723
+batch 213: in 10, out 10, rejected 0, marked seen 0, 0.67s (15 ev/s) @1792066082732
+[Stage 1917:=====================================>                  (2 + 1) / 3]                                                                                batch 214: in 4, out 3, rejected 1, marked seen 0, 0.66s (6 ev/s) @1792066083715
+[Stage 1926:============================>                           (1 + 1) / 2]                                                                                batch 215: in 2, out 2, rejected 0, marked seen 0, 0.66s (3 ev/s) @1792066084721
+batch 216: in 2, out 2, rejected 0, marked seen 1, 0.65s (3 ev/s) @1792066085696
+stopping ...
+26/10/15 17:38:38 WARN DAGScheduler: Failed to cancel job group bf6b7cce-aae4-4c7e-8bdf-ca82b57434b8. Cannot find active jobs for it.
+26/10/15 17:38:38 WARN DAGScheduler: Failed to cancel job group bf6b7cce-aae4-4c7e-8bdf-ca82b57434b8. Cannot find active jobs for it.

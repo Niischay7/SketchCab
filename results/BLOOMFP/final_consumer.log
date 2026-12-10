@@ -1,0 +1,16 @@
+final consumer: taxi.metrics + taxi.lsh -> /Users/niischay/Desktop/BDA_Assignment_2/results/results.jsonl (run_id BLOOMFP); 644 windows already in the file will be skipped
+BLOOMFP 2025-12-31T23:00 | events 42,300 | hll 5/5 (0.1%) | dgim k=5000 498.0/409 | fare err 0.24% | lsh 0 cand, 0 true, recall n/a | p95 3477 ms | lag 3002 | prod 3011/s
+BLOOMFP 2026-01-01T00:00 | events 42,300 | hll 3687/3688 (0.0%) | dgim k=5000 498.0/409 | fare err 0.24% | lsh 337 cand, 367 true, recall 0.57 | p95 5173 ms | lag 3002 | prod 3011/s
+BLOOMFP 2026-01-01T01:00 | events 45,298 | hll 4328/4313 (0.3%) | dgim k=5000 461.0/421 | fare err 0.36% | lsh 345 cand, 378 true, recall 0.61 | p95 4305 ms | lag 2977 | prod 3011/s
+BLOOMFP 2026-01-01T02:00 | events 45,298 | hll 3827/3744 (2.2%) | dgim k=5000 461.0/421 | fare err 0.36% | lsh 222 cand, 185 true, recall 0.61 | p95 2824 ms | lag 2977 | prod 3011/s
+BLOOMFP 2026-01-01T03:00 | events 48,248 | hll 3446/3402 (1.3%) | dgim k=5000 383.0/339 | fare err 0.48% | lsh 178 cand, 94 true, recall 0.68 | p95 1946 ms | lag 2979 | prod 3011/s
+BLOOMFP 2026-01-01T04:00 | events 51,189 | hll 2412/2464 (2.1%) | dgim k=5000 336.0/282 | fare err 0.80% | lsh 54 cand, 7 true, recall 1.00 | p95 2045 ms | lag 3001 | prod 3011/s
+BLOOMFP 2026-01-01T05:00 | events 57,078 | hll 1678/1664 (0.9%) | dgim k=5000 249.0/257 | fare err 1.14% | lsh 6 cand, 0 true, recall n/a | p95 2030 ms | lag 2975 | prod 3021/s
+BLOOMFP 2026-01-01T06:00 | events 60,007 | hll 1651/1642 (0.6%) | dgim k=5000 251.0/223 | fare err 1.53% | lsh 3 cand, 0 true, recall n/a | p95 1956 ms | lag 2990 | prod 3021/s
+BLOOMFP 2026-01-01T07:00 | events 65,867 | hll 1481/1467 (1.0%) | dgim k=5000 322.0/293 | fare err 1.25% | lsh 10 cand, 0 true, recall n/a | p95 2031 ms | lag 2988 | prod 3021/s
+BLOOMFP 2026-01-01T08:00 | events 71,741 | hll 1282/1286 (0.3%) | dgim k=5000 473.0/419 | fare err 1.54% | lsh 13 cand, 1 true, recall 1.00 | p95 1621 ms | lag 2982 | prod 3027/s
+BLOOMFP 2026-01-01T09:00 | events 77,632 | hll 1493/1514 (1.4%) | dgim k=5000 563.0/539 | fare err 1.25% | lsh 31 cand, 7 true, recall 0.71 | p95 2028 ms | lag 2966 | prod 3027/s
+BLOOMFP 2026-01-01T10:00 | events 83,522 | hll 1871/1839 (1.7%) | dgim k=5000 843.0/600 | fare err 1.06% | lsh 105 cand, 40 true, recall 0.62 | p95 2150 ms | lag 3009 | prod 3027/s
+BLOOMFP 2026-01-01T11:00 | events 89,475 | hll 2139/2160 (1.0%) | dgim k=5000 528.0/514 | fare err 0.33% | lsh 248 cand, 149 true, recall 0.74 | p95 2035 ms | lag 2977 | prod 3033/s
+BLOOMFP 2026-01-01T12:00 | events 95,382 | hll 2405/2416 (0.5%) | dgim k=5000 601.0/517 | fare err 0.44% | lsh 307 cand, 223 true, recall 0.64 | p95 1988 ms | lag 2961 | prod 3033/s
+final consumer done: wrote 14 windows (0 partial), skipped 0 reports already written, 0 half-matched windows left unwritten

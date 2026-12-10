@@ -1,0 +1,14 @@
+{
+  "run_id": "P4",
+  "stage": "stage3",
+  "updated_ts_ms": 1792065551166,
+  "last_batch_id": 47,
+  "events_processed": 294507,
+  "late_dropped": 3916,
+  "bad_rows": 0,
+  "duplicates_marked": 8279,
+  "windows_closed": 63,
+  "open_windows": 7,
+  "watermark": "2026-01-03T14:05:24",
+  "eps": 3631.7
+}

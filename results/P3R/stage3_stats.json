@@ -1,0 +1,14 @@
+{
+  "run_id": "P3R",
+  "stage": "stage3",
+  "updated_ts_ms": 1792066460151,
+  "last_batch_id": 62,
+  "events_processed": 293934,
+  "late_dropped": 4437,
+  "bad_rows": 0,
+  "duplicates_marked": 8012,
+  "windows_closed": 63,
+  "open_windows": 7,
+  "watermark": "2026-01-03T14:05:24",
+  "eps": 3629.5
+}

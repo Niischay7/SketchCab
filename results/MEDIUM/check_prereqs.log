@@ -1,0 +1,16 @@
+[ok]      Java 17 at /opt/homebrew/opt/openjdk@17/libexec/openjdk.jdk/Contents/Home
+[ok]      Kafka binaries found (/opt/homebrew/bin/kafka-topics)
+[ok]      Python 3.14.6 (/Users/niischay/Desktop/BDA_Assignment_2/.venv/bin/python)
+          package confluent-kafka 2.16.0
+          package pyyaml 6.0.3
+          package pandas 3.0.6
+          package pyarrow 26.0.0
+          package mmh3 5.3.1
+          package pyspark 4.2.0
+          package numpy 2.5.4
+          package matplotlib 3.11.2
+[ok]      packages from requirements.txt are installed (presence only; versions are not compared)
+[ok]      Kafka already running on port 9092 (started by scripts/kafka_start.sh, pid 66865)
+[ok]      dataset found: /Users/niischay/Downloads/yellow_tripdata_2026-01.parquet ( 61M)
+
+All prerequisites are present.

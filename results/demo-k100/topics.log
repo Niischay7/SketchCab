@@ -1,0 +1,7 @@
+deleted: taxi.raw, taxi.clean, taxi.metrics, taxi.lsh
+consumer groups: none to delete
+topics ready:
+  taxi.raw       4 partitions
+  taxi.clean     4 partitions
+  taxi.metrics   1 partition
+  taxi.lsh       1 partition

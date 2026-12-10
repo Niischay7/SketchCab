@@ -1,0 +1,2 @@
+final consumer: taxi.metrics + taxi.lsh -> /Users/niischay/Desktop/BDA_Assignment_2/results/results.jsonl (run_id demo-k100); 672 windows already in the file will be skipped
+final consumer done: wrote 0 windows (0 partial), skipped 0 reports already written, 0 half-matched windows left unwritten

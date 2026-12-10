@@ -1,0 +1,31 @@
+====================================================================================================
+RESTART TEST: kill -9 on Stage 2, restart with the same checkpoint and state file
+====================================================================================================
+timeline (118 samples, one per second, saved to lag_timeline.csv)
+  steady lag before the kill (median)      : 1494 events
+  down for                                 : 11.1 s (kill at the sample with lag 1510; lag kept growing while Stage 2 was down)
+  lag when Stage 2 was restarted           : 17874 events;   peak after the kill: 35751 events
+  restart took until 'stage2 running'      : 7 s (JVM + Spark start-up)
+  back to the pre-kill lag level           : 26 s after the kill (8 s after Stage 2 was running again)
+  lag 0 on taxi.clean                      : 51 s after the kill
+
+offsets on taxi.clean that Stage 2 had processed (next offset to read, per partition)
+  partition   before kill  first update after restart       final
+          0        13,590                      13,989      26,554
+          1        16,516                      17,013      31,422
+          2        11,586                      11,955      21,896
+          3        11,510                      11,755      19,779
+      total        53,202                      54,712      99,651   (taxi.clean holds 99,651 messages: final lag 0)
+  no offset went backwards: yes
+
+state
+  restored from stage2_state.pkl: YES, batch 32 with 53,130 events processed
+  last stats written before the kill: batch 32, 53,130 events processed (consistent; the pickle is saved just before the stats file, so it can be one batch ahead)
+  interrupted batch replayed from the Spark checkpoint: no rollback was needed (the kill fell between batches, or the batch never reached the state)
+
+count check: messages sent - rejected by Stage 1 - late_dropped by Stage 2 = processed by Stage 2
+  101,982 - 2,331 - 148 - 0 bad = 99,503;   Stage 2 processed 99,503   ->  OK, exact
+
+results.jsonl: 14 windows for this run, 14 distinct (no window written twice)
+run_experiment exit code: 0
+====================================================================================================

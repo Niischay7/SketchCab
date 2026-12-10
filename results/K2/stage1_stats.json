@@ -1,0 +1,35 @@
+{
+  "run_id": "K2",
+  "stage": "stage1",
+  "updated_ts_ms": 1792065808737,
+  "last_batch_id": 64,
+  "batches": 65,
+  "events_in": 306027,
+  "events_out": 298380,
+  "rejected": 7647,
+  "rejected_by_reason": {
+    "malformed_json": 0,
+    "missing_event_id": 0,
+    "missing_zone": 0,
+    "bad_timestamp": 0,
+    "missing_fare": 0,
+    "negative_fare": 4099,
+    "distance_out_of_range": 11,
+    "bad_duration": 3537
+  },
+  "bloom_seen_before": 8736,
+  "eps_overall": 3834.4,
+  "eps_last_batch": 1.5,
+  "last_batch_events_in": 1,
+  "last_batch_seconds": 0.676,
+  "bloom": {
+    "n_inserted": 289644,
+    "m": 1917012,
+    "k": 7,
+    "memory_bytes": 239627,
+    "theoretical_fp_rate": 0.05047937701411513,
+    "target_fp_rate": 0.01,
+    "n_expected": 200000,
+    "fill_ratio": 0.6563094023407261
+  }
+}

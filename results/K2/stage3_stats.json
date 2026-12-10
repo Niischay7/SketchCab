@@ -1,0 +1,14 @@
+{
+  "run_id": "K2",
+  "stage": "stage3",
+  "updated_ts_ms": 1792065810149,
+  "last_batch_id": 63,
+  "events_processed": 294086,
+  "late_dropped": 4294,
+  "bad_rows": 0,
+  "duplicates_marked": 8048,
+  "windows_closed": 63,
+  "open_windows": 7,
+  "watermark": "2026-01-03T14:05:24",
+  "eps": 3672.3
+}

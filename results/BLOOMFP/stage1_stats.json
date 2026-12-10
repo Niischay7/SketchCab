@@ -1,0 +1,35 @@
+{
+  "run_id": "BLOOMFP",
+  "stage": "stage1",
+  "updated_ts_ms": 1792068563702,
+  "last_batch_id": 52,
+  "batches": 53,
+  "events_in": 101965,
+  "events_out": 99629,
+  "rejected": 2336,
+  "rejected_by_reason": {
+    "malformed_json": 0,
+    "missing_event_id": 0,
+    "missing_zone": 0,
+    "bad_timestamp": 0,
+    "missing_fare": 0,
+    "negative_fare": 1161,
+    "distance_out_of_range": 2,
+    "bad_duration": 1173
+  },
+  "bloom_seen_before": 33839,
+  "eps_overall": 1697.1,
+  "eps_last_batch": 1.5,
+  "last_batch_events_in": 1,
+  "last_batch_seconds": 0.65,
+  "bloom": {
+    "n_inserted": 65790,
+    "m": 191702,
+    "k": 7,
+    "memory_bytes": 23963,
+    "theoretical_fp_rate": 0.5147469626406187,
+    "target_fp_rate": 0.01,
+    "n_expected": 20000,
+    "fill_ratio": 0.9719251755328583
+  }
+}

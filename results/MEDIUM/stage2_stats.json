@@ -1,0 +1,21 @@
+{
+  "run_id": "MEDIUM",
+  "stage": "stage2",
+  "updated_ts_ms": 1792066218191,
+  "last_batch_id": 61,
+  "events_processed": 294022,
+  "late_dropped": 4391,
+  "bad_rows": 0,
+  "duplicates_marked": 8057,
+  "windows_closed": 63,
+  "open_windows": 7,
+  "periodic_reports": 14,
+  "watermark": "2026-01-03T14:05:24",
+  "eps": 3644.2,
+  "processed_offsets": {
+    "0": 81583,
+    "1": 97058,
+    "2": 67016,
+    "3": 52756
+  }
+}

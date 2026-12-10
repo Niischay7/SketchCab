@@ -1,0 +1,14 @@
+{
+  "run_id": "demo-k100",
+  "stage": "stage3",
+  "updated_ts_ms": 1792750847737,
+  "last_batch_id": 43,
+  "events_processed": 29994,
+  "late_dropped": 0,
+  "bad_rows": 0,
+  "duplicates_marked": 584,
+  "windows_closed": 0,
+  "open_windows": 5,
+  "watermark": "2025-12-31T21:20:58",
+  "eps": 546.9
+}

@@ -1,0 +1,21 @@
+{
+  "run_id": "LOW",
+  "stage": "stage2",
+  "updated_ts_ms": 1792066091233,
+  "last_batch_id": 215,
+  "events_processed": 297558,
+  "late_dropped": 805,
+  "bad_rows": 0,
+  "duplicates_marked": 8712,
+  "windows_closed": 63,
+  "open_windows": 7,
+  "periodic_reports": 43,
+  "watermark": "2026-01-03T14:05:24",
+  "eps": 1278.7,
+  "processed_offsets": {
+    "0": 81595,
+    "1": 96955,
+    "2": 66953,
+    "3": 52860
+  }
+}

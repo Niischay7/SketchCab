@@ -1,0 +1,81 @@
+{
+  "run_id": "P4",
+  "seconds": 125.2,
+  "settings": {
+    "partitions": 4,
+    "consumers": 6,
+    "key_mode": "pickup_zone",
+    "requested_rate": 6000,
+    "events": 300000,
+    "allowed_lateness_seconds": 21600
+  },
+  "producer": {
+    "actual_rate": 6087.9,
+    "total_sent": 306083,
+    "duplicates_sent": 6083,
+    "delayed_sent": 5841,
+    "skew": 0.2819,
+    "messages_per_partition": {
+      "0": 66191,
+      "1": 83691,
+      "2": 86272,
+      "3": 69929
+    },
+    "main_phase_seconds": 50.007,
+    "drain_seconds": 21.691
+  },
+  "stage1": {
+    "events_in": 306083,
+    "events_out": 298423,
+    "rejected": 7660,
+    "bloom_seen_before": 8801,
+    "eps_overall": 3784.9
+  },
+  "stage2": {
+    "events_processed": 294399,
+    "late_dropped": 4024,
+    "windows_closed": 63,
+    "open_windows": 7,
+    "eps": 3509.7
+  },
+  "stage3": {
+    "events_processed": 294507,
+    "late_dropped": 3916,
+    "windows_closed": 63,
+    "open_windows": 7,
+    "eps": 3631.7
+  },
+  "bloom_observed": {
+    "fp_rate": 0.009863011825358026,
+    "fn_rate": 0.0,
+    "false_positive_examples": 2885,
+    "m": 1917012,
+    "k": 7,
+    "n_inserted": 289622
+  },
+  "windows": {
+    "windows_stage2": 63,
+    "windows_stage3": 63,
+    "windows_written": 63,
+    "lines_in_results_jsonl": 63,
+    "still_open_not_reported": 7
+  },
+  "quality": {
+    "hll_error_pct_mean": 0.8789,
+    "hll_error_pct_max": 2.7367,
+    "dgim_error_pct_mean": 14.506,
+    "sampling_error_pct_mean": 0.3575,
+    "lsh_recall_mean_20x5": 0.7269,
+    "lsh_recall_mean_25x4": 0.9229
+  },
+  "performance": {
+    "latency_p50_ms_mean": 3887.5714,
+    "latency_p95_ms_max": 7893.0,
+    "max_lag_clean_seen": 20751,
+    "max_lag_raw_seen": 38293
+  },
+  "files": {
+    "directory": "/Users/niischay/Desktop/BDA_Assignment_2/results/P4",
+    "results_jsonl": "/Users/niischay/Desktop/BDA_Assignment_2/results/results.jsonl"
+  }
+}

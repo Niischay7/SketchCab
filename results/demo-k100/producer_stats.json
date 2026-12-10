@@ -1,0 +1,30 @@
+{
+  "run_id": "demo-k100",
+  "requested_rate": 1000,
+  "actual_rate": 1010.5,
+  "total_sent": 30594,
+  "duplicates_sent": 594,
+  "delayed_sent": 587,
+  "messages_per_partition": {
+    "0": 6631,
+    "1": 8156,
+    "2": 8536,
+    "3": 7271
+  },
+  "skew": 0.279,
+  "originals_sent": 30000,
+  "events_in_input": 30000,
+  "key_mode": "pickup_zone",
+  "partitions": 4,
+  "duplicate_rate": 0.02,
+  "delayed_event_rate": 0.02,
+  "max_delay_seconds": 20,
+  "main_phase_seconds": 30.01,
+  "main_phase_messages": 30324,
+  "drain_seconds": 18.542,
+  "delivered": 30594,
+  "failed": 0,
+  "interrupted": false,
+  "final": true,
+  "seed": 42
+}

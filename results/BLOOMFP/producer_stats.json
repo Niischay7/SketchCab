@@ -1,0 +1,30 @@
+{
+  "run_id": "BLOOMFP",
+  "requested_rate": 3000,
+  "actual_rate": 3035.7,
+  "total_sent": 101965,
+  "duplicates_sent": 1965,
+  "delayed_sent": 1956,
+  "messages_per_partition": {
+    "0": 22809,
+    "1": 27352,
+    "2": 28510,
+    "3": 23294
+  },
+  "skew": 0.2796,
+  "originals_sent": 100000,
+  "events_in_input": 100000,
+  "key_mode": "pickup_zone",
+  "partitions": 4,
+  "duplicate_rate": 0.02,
+  "delayed_event_rate": 0.02,
+  "max_delay_seconds": 20,
+  "main_phase_seconds": 33.338,
+  "main_phase_messages": 101203,
+  "drain_seconds": 20.258,
+  "delivered": 101965,
+  "failed": 0,
+  "interrupted": false,
+  "final": true,
+  "seed": 42
+}

@@ -1,0 +1,1 @@
+/Users/niischay/Desktop/BDA_Assignment_2/.venv/bin/python /Users/niischay/Desktop/BDA_Assignment_2/producer/producer.py --set run_id=BLOOMFP --set partitions=4 --set consumers=4 --set producer_rate=3000 --set num_events=100000 --set data_path=/Users/niischay/Downloads/yellow_tripdata_2026-01.parquet --set bloom_expected_items=20000 --set checkpoint_dir=checkpoints/BLOOMFP

@@ -1,0 +1,30 @@
+{
+  "run_id": "restart",
+  "requested_rate": 1500,
+  "actual_rate": 1523.7,
+  "total_sent": 101982,
+  "duplicates_sent": 1982,
+  "delayed_sent": 1939,
+  "messages_per_partition": {
+    "0": 22820,
+    "1": 27338,
+    "2": 28494,
+    "3": 23330
+  },
+  "skew": 0.2794,
+  "originals_sent": 100000,
+  "events_in_input": 100000,
+  "key_mode": "pickup_zone",
+  "partitions": 4,
+  "duplicate_rate": 0.02,
+  "delayed_event_rate": 0.02,
+  "max_delay_seconds": 20,
+  "main_phase_seconds": 66.676,
+  "main_phase_messages": 101596,
+  "drain_seconds": 18.997,
+  "delivered": 101982,
+  "failed": 0,
+  "interrupted": false,
+  "final": true,
+  "seed": 42
+}
