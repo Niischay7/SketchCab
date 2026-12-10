@@ -1,8 +1,10 @@
-# Real-Time Taxi Stream Analytics with Kafka, Spark & Streaming Algorithms
+# SketchCab
+
+### Real-Time Taxi Stream Analytics with Kafka, Spark & Streaming Algorithms
 
 A multi-stage **real-time streaming pipeline** that replays NYC Yellow Taxi trips (Jan 2026) through **Apache Kafka** and processes them with **PySpark Structured Streaming**. The stages use classic streaming and sketching algorithms: **Bloom filter**, **reservoir sampling**, **HyperLogLog**, **DGIM** and **MinHash-LSH**. Every hop after the producer is a Kafka topic, and the pipeline survives a `kill -9` restart without losing or double-counting events.
 
-> Course project: Big Data Analytics (BDA), Assignment 2. A second, independent implementation of the same assignment is in [kafka-spark-streaming-taxi-pipeline](https://github.com/Niischay7/kafka-spark-streaming-taxi-pipeline).
+> Course project: Big Data Analytics (BDA), Assignment 2. A second, independent implementation of the same assignment is in [StreamCab](https://github.com/Niischay7/StreamCab).
 
 ![Architecture](architecture.png)
 
